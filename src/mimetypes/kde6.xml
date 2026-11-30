@@ -89,6 +89,7 @@ Notes:
     <comment xml:lang="tok">poki pi ilo RELAX NG</comment>
     <comment xml:lang="tr">RELAX NG</comment>
     <comment xml:lang="uk">RELAX NG</comment>
+    <comment xml:lang="uz">RELAX NG</comment>
     <comment xml:lang="vi">RELAX NG</comment>
     <comment xml:lang="zh_CN">RELAX NG</comment>
     <comment xml:lang="zh_TW">RELAX NG</comment>
@@ -164,6 +165,7 @@ Notes:
     <comment xml:lang="tr">CD sesi</comment>
     <comment xml:lang="ug">ئۈن CD</comment>
     <comment xml:lang="uk">звуковий компакт-диск</comment>
+    <comment xml:lang="uz">CD audio</comment>
     <comment xml:lang="vi">âm thanh CD</comment>
     <comment xml:lang="zh_CN">CD 音频</comment>
     <comment xml:lang="zh_TW">CD 音效</comment>
@@ -238,6 +240,7 @@ Notes:
     <comment xml:lang="tr">SNF biteşlem yazı tipi</comment>
     <comment xml:lang="ug">SNF بىت سۈرەت خەت نۇسخىسى</comment>
     <comment xml:lang="uk">растровий файл SNF</comment>
+    <comment xml:lang="uz">SNF rastr şrifti</comment>
     <comment xml:lang="vi">phông chữ kiểu bản đồ bit SNF</comment>
     <comment xml:lang="zh_CN">SNF 点阵字体</comment>
     <comment xml:lang="zh_TW">SNF Bitmap 字型</comment>
@@ -314,6 +317,7 @@ Notes:
     <comment xml:lang="tr">Java programcığı</comment>
     <comment xml:lang="ug">Java قوللانچاق</comment>
     <comment xml:lang="uk">аплет Java</comment>
+    <comment xml:lang="uz">Java apleti</comment>
     <comment xml:lang="vi">tiểu ứng dụng Java</comment>
     <comment xml:lang="zh_CN">Java 小程序</comment>
     <comment xml:lang="zh_TW">Java applet</comment>
@@ -388,6 +392,7 @@ Notes:
     <comment xml:lang="tr">KDE renk şeması</comment>
     <comment xml:lang="ug">KDE رەڭ لايىھەسى</comment>
     <comment xml:lang="uk">схема кольорів KDE</comment>
+    <comment xml:lang="uz">KDE rang sxemasi</comment>
     <comment xml:lang="vi">quy hoạch màu KDE</comment>
     <comment xml:lang="zh_CN">KDE 配色方案</comment>
     <comment xml:lang="zh_TW">KDE 配色</comment>
@@ -466,6 +471,7 @@ Notes:
     <comment xml:lang="tr">KNewStuff paketi</comment>
     <comment xml:lang="ug">KNewStuff بوغچا</comment>
     <comment xml:lang="uk">пакунок KNewStuff</comment>
+    <comment xml:lang="uz">KNewStuff paketi</comment>
     <comment xml:lang="vi">gói KNewStuff</comment>
     <comment xml:lang="zh_CN">KNewStuff 软件包</comment>
     <comment xml:lang="zh_TW">KNewStuff 套件</comment>
@@ -540,6 +546,7 @@ Notes:
     <comment xml:lang="tr">K Cüzdan cüzdanı</comment>
     <comment xml:lang="ug">KWallet ھەميانى</comment>
     <comment xml:lang="uk">торбинка KWallet</comment>
+    <comment xml:lang="uz">KWallet hamyoni</comment>
     <comment xml:lang="vi">ví KWallet</comment>
     <comment xml:lang="zh_CN">KWallet 密码库</comment>
     <comment xml:lang="zh_TW">KWallet 錢包</comment>
@@ -617,6 +624,7 @@ Notes:
     <comment xml:lang="tok">ilo lili</comment>
     <comment xml:lang="tr">plasmoid</comment>
     <comment xml:lang="uk">плазмоїд</comment>
+    <comment xml:lang="uz">plazmoid</comment>
     <comment xml:lang="vi">plasmoid</comment>
     <comment xml:lang="zh_CN">Plasma 小程序</comment>
     <comment xml:lang="zh_TW">Plasma 小程式</comment>
@@ -692,6 +700,7 @@ Notes:
     <comment xml:lang="tr">SuperKaramba teması</comment>
     <comment xml:lang="ug">SuperKaramba ئۆرنىكى</comment>
     <comment xml:lang="uk">тема SuperKaramba</comment>
+    <comment xml:lang="uz">SuperKaramba mavzusi</comment>
     <comment xml:lang="vi">chủ đề SuperKaramba</comment>
     <comment xml:lang="zh_CN">SuperKaramba 主题</comment>
     <comment xml:lang="zh_TW">SuperKaramba 主題</comment>
@@ -766,6 +775,7 @@ Notes:
     <comment xml:lang="tr">Calligra Plan proje yönetimi belgesi</comment>
     <comment xml:lang="ug">Calligra Plan قۇرۇلۇش باشقۇرۇش پۈتۈكى</comment>
     <comment xml:lang="uk">документ керування роботами Plan зі складу Calligra</comment>
+    <comment xml:lang="uz">Calligra Plan loyihani boşqariş hujjati</comment>
     <comment xml:lang="vi">tài liệu quản lí dự án Calligra Plan</comment>
     <comment xml:lang="zh_CN">Calligra Plan 项目管理文档</comment>
     <comment xml:lang="zh_TW">Calligra Plan 專案管理文件</comment>
@@ -840,6 +850,7 @@ Notes:
     <comment xml:lang="tr">Calligra Plan iş paketi belgesi</comment>
     <comment xml:lang="ug">Calligra Plan خىزمەت بوغچا پۈتۈكى</comment>
     <comment xml:lang="uk">пакунок роботи Plan зі складу Calligra</comment>
+    <comment xml:lang="uz">Calligra Plan iş paketi hujjati</comment>
     <comment xml:lang="vi">tài liệu gói công việc Calligra Plan</comment>
     <comment xml:lang="zh_CN">Calligra Plan 工作包文档</comment>
     <comment xml:lang="zh_TW">Calligra Plan 工作套件文件</comment>
@@ -914,6 +925,7 @@ Notes:
     <comment xml:lang="tr">KPlato proje yönetimi belgesi</comment>
     <comment xml:lang="ug">KPlato قۇرۇلۇش باشقۇرۇش پۈتۈكى</comment>
     <comment xml:lang="uk">документ керування роботами KPlato</comment>
+    <comment xml:lang="uz">KPlato loyihani boşqariş hujjati</comment>
     <comment xml:lang="vi">tài liệu quản lí dự án KPlato</comment>
     <comment xml:lang="zh_CN">KPlato 项目管理文档</comment>
     <comment xml:lang="zh_TW">KPlato 專案管理文件</comment>
@@ -988,6 +1000,7 @@ Notes:
     <comment xml:lang="tr">KPlato proje yönetimi çalışma paketi</comment>
     <comment xml:lang="ug">KPlato قۇرۇلۇش باشقۇرۇش خىزمەت بوغچىسى</comment>
     <comment xml:lang="uk">пакунок проєкту керування роботами KPlato</comment>
+    <comment xml:lang="uz">KPlato loyihani boşqariş iş paketi</comment>
     <comment xml:lang="vi">gói công việc quản lí dự án KPlato</comment>
     <comment xml:lang="zh_CN">KPlato 项目管理工作包</comment>
     <comment xml:lang="zh_TW">KPlato 專案管理工作套件</comment>
@@ -1062,6 +1075,7 @@ Notes:
     <comment xml:lang="tr">Kugar arşivi</comment>
     <comment xml:lang="ug">Kugar ئارخىپى</comment>
     <comment xml:lang="uk">архів Kugar</comment>
+    <comment xml:lang="uz">Kugar arxivi</comment>
     <comment xml:lang="vi">kho trữ Kugar</comment>
     <comment xml:lang="zh_CN">Kugar 存档文件</comment>
     <comment xml:lang="zh_TW">Kugar 封存檔</comment>
@@ -1138,6 +1152,7 @@ Notes:
     <comment xml:lang="tr">web arşivi</comment>
     <comment xml:lang="ug">تور بەت ئارخىپى</comment>
     <comment xml:lang="uk">вебархів</comment>
+    <comment xml:lang="uz">veb-arxiv</comment>
     <comment xml:lang="vi">kho trữ web</comment>
     <comment xml:lang="zh_CN">网页存档文件</comment>
     <comment xml:lang="zh_TW">網頁封存檔</comment>
@@ -1213,6 +1228,7 @@ Notes:
     <comment xml:lang="tr">W3C XML şeması</comment>
     <comment xml:lang="ug">W3C XML لايىھە</comment>
     <comment xml:lang="uk">схема XML W3C</comment>
+    <comment xml:lang="uz">W3C XML sxemasi</comment>
     <comment xml:lang="vi">sơ đồ XML W3C</comment>
     <comment xml:lang="zh_CN">W3C XML 结构定义</comment>
     <comment xml:lang="zh_TW">W3C XML 機制</comment>
@@ -1287,6 +1303,7 @@ Notes:
     <comment xml:lang="tr">K Fotoğraf Albümü içe aktar</comment>
     <comment xml:lang="ug">KPhotoAlbum ئەكىر</comment>
     <comment xml:lang="uk">файли імпортування KPhotoAlbum</comment>
+    <comment xml:lang="uz">KPhotoAlbum importi</comment>
     <comment xml:lang="vi">phần nhập khẩu KPhotoAlbum</comment>
     <comment xml:lang="zh_CN">KPhotoAlbum 导入文件</comment>
     <comment xml:lang="zh_TW">KPhotoAlbum 匯入</comment>
@@ -1362,6 +1379,7 @@ Notes:
     <comment xml:lang="tr">HDR görsel</comment>
     <comment xml:lang="ug">HDR سۈرەت</comment>
     <comment xml:lang="uk">зображення HDR</comment>
+    <comment xml:lang="uz">HDR tasvir</comment>
     <comment xml:lang="vi">ảnh HDR</comment>
     <comment xml:lang="zh_CN">HDR 图像</comment>
     <comment xml:lang="zh_TW">HDR 影像</comment>
@@ -1440,6 +1458,7 @@ Notes:
     <comment xml:lang="tr">KDE ham görsel biçimleri</comment>
     <comment xml:lang="ug">KDE ئەسلى سۈرەت پىچىمى</comment>
     <comment xml:lang="uk">формати цифрових негативів KDE</comment>
+    <comment xml:lang="uz">KDE xom tasvir formatlari</comment>
     <comment xml:lang="vi">các định dạng ảnh thô ở KDE</comment>
     <comment xml:lang="zh_CN">KDE RAW 图像格式</comment>
     <comment xml:lang="zh_TW">KDE 原始影像格式</comment>
@@ -1524,6 +1543,7 @@ Notes:
     <comment xml:lang="tr">Intel® onaltılık nesne dosyası</comment>
     <comment xml:lang="ug">Intel® ئون ئالتىلىك جىسىم ھۆججىتى</comment>
     <comment xml:lang="uk">шістнадцятковий об'єктний файл Intel®</comment>
+    <comment xml:lang="uz">Intel® ön oltilik obyekt fayli</comment>
     <comment xml:lang="vi">tệp đối tượng thập lục phân Intel®</comment>
     <comment xml:lang="zh_CN">Intel® 十六进制对象文件</comment>
     <comment xml:lang="zh_TW">Intel® hexadecimal 物件檔</comment>
@@ -1599,6 +1619,7 @@ Notes:
     <comment xml:lang="tr">Kate dosya listesi yükleyici eklentisi listesi</comment>
     <comment xml:lang="ug">Kate ھۆججەت تىزىمى يۈكلىگۈچ قىستۇرما تىزىمى</comment>
     <comment xml:lang="uk">список файлів Kate</comment>
+    <comment xml:lang="uz">Kate fayllar röyxatini yuklovçi plagin röyxati</comment>
     <comment xml:lang="vi">danh sách của phần cài cắm "Bộ tải danh sách tệp" trong Kate</comment>
     <comment xml:lang="zh_CN">Kate 文件列表加载器插件列表</comment>
     <comment xml:lang="zh_TW">Kate 檔案清單載入器外掛程式清單</comment>
@@ -1675,6 +1696,7 @@ Notes:
     <comment xml:lang="tr">abc müzik notalama dosyası</comment>
     <comment xml:lang="ug">abc نەغمە بەلگە ھۆججىتى</comment>
     <comment xml:lang="uk">файл нотного стану abc</comment>
+    <comment xml:lang="uz">abc musiqiy notatsiya fayli</comment>
     <comment xml:lang="vi">tệp kí hiệu âm nhạc abc</comment>
     <comment xml:lang="zh_CN">abc 乐谱文件</comment>
     <comment xml:lang="zh_TW">abc 音樂通知檔</comment>
@@ -1755,6 +1777,7 @@ Notes:
     <comment xml:lang="tr">yazı tipi paketi</comment>
     <comment xml:lang="ug">خەت نۇسخا بوغچىسى</comment>
     <comment xml:lang="uk">пакунок шрифтів</comment>
+    <comment xml:lang="uz">şriftlar paketi</comment>
     <comment xml:lang="vi">gói phông chữ</comment>
     <comment xml:lang="zh_CN">字体包</comment>
     <comment xml:lang="zh_TW">字型套件</comment>
@@ -1832,6 +1855,7 @@ Notes:
     <comment xml:lang="tr">Windows sunucusu</comment>
     <comment xml:lang="ug">Windows مۇلازىمېتىر</comment>
     <comment xml:lang="uk">сервер Windows</comment>
+    <comment xml:lang="uz">Windows serveri</comment>
     <comment xml:lang="vi">máy chủ Windows</comment>
     <comment xml:lang="zh_CN">Windows 服务器</comment>
     <comment xml:lang="zh_TW">Windows 伺服器</comment>
@@ -1907,6 +1931,7 @@ Notes:
     <comment xml:lang="tr">Windows çalışma grubu</comment>
     <comment xml:lang="ug">Windows خىزمەت گۇرۇپپىسى</comment>
     <comment xml:lang="uk">робоча група Windows</comment>
+    <comment xml:lang="uz">Windows işçi guruhi</comment>
     <comment xml:lang="vi">nhóm làm việc Windows</comment>
     <comment xml:lang="zh_CN">Windows 工作组</comment>
     <comment xml:lang="zh_TW">Windows 工作群組</comment>
@@ -1982,6 +2007,7 @@ Notes:
     <comment xml:lang="tr">KDE sistem izleyicisi</comment>
     <comment xml:lang="ug">KDE سىستېما كۆزەتكۈچ</comment>
     <comment xml:lang="uk">монітор системи KDE</comment>
+    <comment xml:lang="uz">KDE tizim monitori</comment>
     <comment xml:lang="vi">trình giám sát hệ thống KDE</comment>
     <comment xml:lang="zh_CN">KDE 系统监视器</comment>
     <comment xml:lang="zh_TW">KDE 系統監視器</comment>
@@ -2058,6 +2084,7 @@ Notes:
     <comment xml:lang="tr">KDE teması</comment>
     <comment xml:lang="ug">KDE ئۆرنىكى</comment>
     <comment xml:lang="uk">тема KDE</comment>
+    <comment xml:lang="uz">KDE mavzusi</comment>
     <comment xml:lang="vi">chủ đề KDE</comment>
     <comment xml:lang="zh_CN">KDE 主题</comment>
     <comment xml:lang="zh_TW">KDE 主題</comment>
@@ -2134,6 +2161,7 @@ Notes:
     <comment xml:lang="tr">Quanta projesi</comment>
     <comment xml:lang="ug">Quanta قۇرۇلۇشى</comment>
     <comment xml:lang="uk">проєкт Quanta</comment>
+    <comment xml:lang="uz">Quanta loyihasi</comment>
     <comment xml:lang="vi">dự án Quanta</comment>
     <comment xml:lang="zh_CN">Quanta 工程</comment>
     <comment xml:lang="zh_TW">Quanta 專案</comment>
@@ -2210,6 +2238,7 @@ Notes:
     <comment xml:lang="tr">Kommander dosyası</comment>
     <comment xml:lang="ug">Kommander ھۆججەت</comment>
     <comment xml:lang="uk">файл Kommander</comment>
+    <comment xml:lang="uz">Kommander fayli</comment>
     <comment xml:lang="vi">tệp Kommander</comment>
     <comment xml:lang="zh_CN">Kommander 文件</comment>
     <comment xml:lang="zh_TW">Kommander 檔案</comment>
@@ -2285,6 +2314,7 @@ Notes:
     <comment xml:lang="tr">patates</comment>
     <comment xml:lang="ug">بەرەڭگە</comment>
     <comment xml:lang="uk">картопля</comment>
+    <comment xml:lang="uz">kartofel</comment>
     <comment xml:lang="vi">potato</comment>
     <comment xml:lang="zh_CN">potato 文件</comment>
     <comment xml:lang="zh_TW">馬鈴薯</comment>
@@ -2360,6 +2390,7 @@ Notes:
     <comment xml:lang="tr">Kolf kaydedilmiş oyunu</comment>
     <comment xml:lang="ug">Kolf ساقلىغان ئويۇن</comment>
     <comment xml:lang="uk">збережена гра Kolf</comment>
+    <comment xml:lang="uz">Kolf saqlangan öyini</comment>
     <comment xml:lang="vi">bàn chơi Kolf đã lưu</comment>
     <comment xml:lang="zh_CN">Kolf 游戏存档</comment>
     <comment xml:lang="zh_TW">Kolf 遊戲存檔</comment>
@@ -2437,6 +2468,7 @@ Notes:
     <comment xml:lang="tr">Kolf etabı</comment>
     <comment xml:lang="ug">Kolf مەيدانى</comment>
     <comment xml:lang="uk">майданчик Kolf</comment>
+    <comment xml:lang="uz">Kolf maydoni</comment>
     <comment xml:lang="vi">sân Kolf</comment>
     <comment xml:lang="zh_CN">Kolf 场地</comment>
     <comment xml:lang="zh_TW">Kolf 球場</comment>
@@ -2518,6 +2550,7 @@ Notes:
     <comment xml:lang="tr">Okular belge arşivi</comment>
     <comment xml:lang="ug">Okular پۈتۈك ئارخىپى</comment>
     <comment xml:lang="uk">архів документа Okular</comment>
+    <comment xml:lang="uz">Okular hujjat arxivi</comment>
     <comment xml:lang="vi">kho trữ tài liệu Okular</comment>
     <comment xml:lang="zh_CN">Okular 文档存档</comment>
     <comment xml:lang="zh_TW">Okular 文件封存檔</comment>
@@ -2594,6 +2627,7 @@ Notes:
     <comment xml:lang="tr">Cabri çizimi</comment>
     <comment xml:lang="ug">Cabri شەكىل</comment>
     <comment xml:lang="uk">рисунок Cabri</comment>
+    <comment xml:lang="uz">Cabri çizmasi</comment>
     <comment xml:lang="vi">hình Cabri</comment>
     <comment xml:lang="zh_CN">Cabri 图形</comment>
     <comment xml:lang="zh_TW">Cabri 圖形</comment>
@@ -2673,6 +2707,7 @@ Notes:
     <comment xml:lang="tr">Dr. Geo çizimi</comment>
     <comment xml:lang="ug">Dr. Geo شەكىل</comment>
     <comment xml:lang="uk">рисунок Dr. Geo</comment>
+    <comment xml:lang="uz">Dr. Geo çizmasi</comment>
     <comment xml:lang="vi">hình Dr. Geo</comment>
     <comment xml:lang="zh_CN">Dr. Geo 图形</comment>
     <comment xml:lang="zh_TW">Dr. Geo 圖形</comment>
@@ -2751,6 +2786,7 @@ Notes:
     <comment xml:lang="tr">KGeo çizimi</comment>
     <comment xml:lang="ug">KGeo شەكىل</comment>
     <comment xml:lang="uk">рисунок KGeo</comment>
+    <comment xml:lang="uz">KGeo çizmasi</comment>
     <comment xml:lang="vi">hình KGeo</comment>
     <comment xml:lang="zh_CN">KGeo 图形</comment>
     <comment xml:lang="zh_TW">KGeo 圖形</comment>
@@ -2826,6 +2862,7 @@ Notes:
     <comment xml:lang="tr">Kig çizimi</comment>
     <comment xml:lang="ug">Kig شەكىل</comment>
     <comment xml:lang="uk">рисунок Kig</comment>
+    <comment xml:lang="uz">Kig çizmasi</comment>
     <comment xml:lang="vi">hình Kig</comment>
     <comment xml:lang="zh_CN">Kig 图形</comment>
     <comment xml:lang="zh_TW">Kig 圖形</comment>
@@ -2902,6 +2939,7 @@ Notes:
     <comment xml:lang="tr">KSeg belgesi</comment>
     <comment xml:lang="ug">KSeg پۈتۈك</comment>
     <comment xml:lang="uk">документ KSeg</comment>
+    <comment xml:lang="uz">KSeg hujjati</comment>
     <comment xml:lang="vi">tài liệu KSeg</comment>
     <comment xml:lang="zh_CN">KSeg 文档</comment>
     <comment xml:lang="zh_TW">KSeg 文件</comment>
@@ -2977,6 +3015,7 @@ Notes:
     <comment xml:lang="tr">Söz dağarcığı çalışma belgesi</comment>
     <comment xml:lang="ug">سۆزلۈك مەشىق پۈتۈكى</comment>
     <comment xml:lang="uk">документ вправ зі словником</comment>
+    <comment xml:lang="uz">luğat maşqi hujjati</comment>
     <comment xml:lang="vi">tài liệu huấn luyện viên từ vựng</comment>
     <comment xml:lang="zh_CN">词汇训练文档</comment>
     <comment xml:lang="zh_TW">字彙訓練師文件</comment>
@@ -3052,6 +3091,7 @@ Notes:
     <comment xml:lang="tr">KmPlot dosyası</comment>
     <comment xml:lang="ug">KmPlot ھۆججەت</comment>
     <comment xml:lang="uk">файл KmPlot</comment>
+    <comment xml:lang="uz">KmPlot fayli</comment>
     <comment xml:lang="vi">tệp KmPlot</comment>
     <comment xml:lang="zh_CN">KmPlot 文件</comment>
     <comment xml:lang="zh_TW">KmPlot 檔案</comment>
@@ -3126,6 +3166,7 @@ Notes:
     <comment xml:lang="tr">K Sözcük Oyunu söz dağarcığı</comment>
     <comment xml:lang="ug">KWordQuiz سۆزلۈك</comment>
     <comment xml:lang="uk">словник KWordQuiz</comment>
+    <comment xml:lang="uz">KWordQuiz luğati</comment>
     <comment xml:lang="vi">từ vựng KWordQuiz</comment>
     <comment xml:lang="zh_CN">KWordQuiz 词汇表</comment>
     <comment xml:lang="zh_TW">KWordQuiz 字彙</comment>
@@ -3200,6 +3241,7 @@ Notes:
     <comment xml:lang="tr">Cachegrind/Callgrind profil dökümü</comment>
     <comment xml:lang="ug">Cachegrind/Callgrind سەپلىمە يۆتكەپ ساقلاش ھۆججىتى</comment>
     <comment xml:lang="uk">дамп профілювання Cachegrind/Callgrind</comment>
+    <comment xml:lang="uz">Cachegrind/Callgrind profil dampi</comment>
     <comment xml:lang="vi">phần xổ tiểu sử Cachegrind/Callgrind</comment>
     <comment xml:lang="zh_CN">Cachegrind/Callgrind 配置转储文件</comment>
     <comment xml:lang="zh_TW">Cachegrind/Callgrind 分析檔傾印</comment>
@@ -3275,6 +3317,7 @@ Notes:
     <comment xml:lang="tr">Umbrello UML Modelleyici dosyası</comment>
     <comment xml:lang="ug">Umbrello UML مودېل قۇرۇش ھۆججىتى</comment>
     <comment xml:lang="uk">файл програми для моделювання UML Umbrello</comment>
+    <comment xml:lang="uz">Umbrello UML Modeller fayli</comment>
     <comment xml:lang="vi">tệp Trình tạo mô hình UML Umbrello</comment>
     <comment xml:lang="zh_CN">Umbrello UML 建模文件</comment>
     <comment xml:lang="zh_TW">Umbrello UML 建模工具檔</comment>
@@ -3353,6 +3396,7 @@ Notes:
     <comment xml:lang="tr">Windows bağlantısı</comment>
     <comment xml:lang="ug">Windows ئۇلانما</comment>
     <comment xml:lang="uk">посилання Windows</comment>
+    <comment xml:lang="uz">Windows havolasi</comment>
     <comment xml:lang="vi">liên kết Windows</comment>
     <comment xml:lang="zh_CN">Windows 链接</comment>
     <comment xml:lang="zh_TW">Windows 連結檔案</comment>
@@ -3431,6 +3475,7 @@ Notes:
     <comment xml:lang="tr">K İndir indirme listesi</comment>
     <comment xml:lang="ug">KGet چۈشۈرۈش تىزىمى</comment>
     <comment xml:lang="uk">список отримань KGet</comment>
+    <comment xml:lang="uz">KGet yuklab oliş röyxati</comment>
     <comment xml:lang="vi">danh sách tải về KGet</comment>
     <comment xml:lang="zh_CN">KGet 下载列表</comment>
     <comment xml:lang="zh_TW">KGet 下載清單</comment>
@@ -3505,6 +3550,7 @@ Notes:
     <comment xml:lang="tr">Kopete duygu simgeleri arşivi</comment>
     <comment xml:lang="ug">Kopete چىراي ئىپادە ئارخىپى</comment>
     <comment xml:lang="uk">архів емоційок Kopete</comment>
+    <comment xml:lang="uz">Kopete his-tuyğu belgilari arxivi</comment>
     <comment xml:lang="vi">kho trữ hình biểu cảm Kopete</comment>
     <comment xml:lang="zh_CN">Kopete 表情存档</comment>
     <comment xml:lang="zh_TW">Kopete 表情圖示封存檔</comment>
@@ -3580,6 +3626,7 @@ Notes:
     <comment xml:lang="tr">ICQ kişisi</comment>
     <comment xml:lang="ug">ICQ ئالاقەداش</comment>
     <comment xml:lang="uk">контакт ICQ</comment>
+    <comment xml:lang="uz">ICQ kontakti</comment>
     <comment xml:lang="vi">liên hệ ICQ</comment>
     <comment xml:lang="zh_CN">ICQ 联系人</comment>
     <comment xml:lang="zh_TW">ICQ 聯絡人</comment>
@@ -3657,6 +3704,7 @@ Notes:
     <comment xml:lang="tr">Microsoft Medya Biçimi</comment>
     <comment xml:lang="ug">Microsoft ۋاسىتە پىچىمى</comment>
     <comment xml:lang="uk">Microsoft Media Format</comment>
+    <comment xml:lang="uz">Microsoft Media formati</comment>
     <comment xml:lang="vi">Định dạng phương tiện Microsoft</comment>
     <comment xml:lang="zh_CN">Microsoft 媒体格式</comment>
     <comment xml:lang="zh_TW">微軟媒體格式</comment>
@@ -3737,6 +3785,7 @@ Notes:
     <comment xml:lang="tr">Turtle RDF belgesi</comment>
     <comment xml:lang="ug">Turtle RDF پۈتۈك</comment>
     <comment xml:lang="uk">документ RDF Turtle</comment>
+    <comment xml:lang="uz">Turtle RDF hujjati</comment>
     <comment xml:lang="vi">tài liệu RDF Turtle</comment>
     <comment xml:lang="zh_CN">Turtle RDF 文档</comment>
     <comment xml:lang="zh_TW">Turtle RDF 文件</comment>
@@ -3811,6 +3860,7 @@ Notes:
     <comment xml:lang="tr">Softimage PIC resmi</comment>
     <comment xml:lang="ug">Softimage PIC سۈرەت</comment>
     <comment xml:lang="uk">зображення PIC Softimage</comment>
+    <comment xml:lang="uz">Softimage PIC tasviri</comment>
     <comment xml:lang="vi">ảnh PIC Softimage</comment>
     <comment xml:lang="zh_CN">Softimage PIC 图像</comment>
     <comment xml:lang="zh_TW">Softimage PIC 影像</comment>
@@ -3888,6 +3938,7 @@ Notes:
     <comment xml:lang="tr">KConfigXT Yapılandırma Seçenekleri</comment>
     <comment xml:lang="ug">KConfigXT سەپلىمە تاللانمىسى</comment>
     <comment xml:lang="uk">параметри налаштування KConfigXT</comment>
+    <comment xml:lang="uz">KConfigXT moslama parametrlari</comment>
     <comment xml:lang="vi">các lựa chọn cấu hình KConfigXT</comment>
     <comment xml:lang="zh_CN">KConfigXT 配置选项</comment>
     <comment xml:lang="zh_TW">KConfigXT 設定選項</comment>
@@ -3968,6 +4019,7 @@ Notes:
     <comment xml:lang="tr">KConfigXT Kod Oluşturma Seçenekleri</comment>
     <comment xml:lang="ug">KConfigXT كود ھاسىللاش تاللانمىسى</comment>
     <comment xml:lang="uk">параметри створення коду KConfigXT</comment>
+    <comment xml:lang="uz">KConfigXT kod yaratiş parametrlari</comment>
     <comment xml:lang="vi">các lựa chọn tạo mã KConfigXT</comment>
     <comment xml:lang="zh_CN">KConfigXT 代码生成选项</comment>
     <comment xml:lang="zh_TW">KConfigXT 代碼產生選項</comment>
@@ -4044,6 +4096,7 @@ Notes:
     <comment xml:lang="tr">KXMLGUI Arayüz Bildirimi</comment>
     <comment xml:lang="ug">KXMLGUI ئارايۈز باياناتى</comment>
     <comment xml:lang="uk">оголошення інтерфейсу KXMLGUI</comment>
+    <comment xml:lang="uz">KXMLGUI interfeys tavsifi</comment>
     <comment xml:lang="vi">khai báo UI KXMLGUI</comment>
     <comment xml:lang="zh_CN">KXMLGUI 界面声明</comment>
     <comment xml:lang="zh_TW">KXMLGUI UI 宣告</comment>
@@ -4125,6 +4178,7 @@ Notes:
     <comment xml:lang="tr">KNotification Beyanı</comment>
     <comment xml:lang="ug">KNotification باياناتى</comment>
     <comment xml:lang="uk">оголошення KNotification</comment>
+    <comment xml:lang="uz">KNotification bildirişnoma tavsifi</comment>
     <comment xml:lang="vi">khai báo KNotification</comment>
     <comment xml:lang="zh_CN">Knotification 声明</comment>
     <comment xml:lang="zh_TW">KNotification 宣告</comment>
@@ -4202,6 +4256,7 @@ Notes:
     <comment xml:lang="tr">KCrash Raporu</comment>
     <comment xml:lang="ug">KCrash دوكلاتى</comment>
     <comment xml:lang="uk">звіт KCrash</comment>
+    <comment xml:lang="uz">KCrash hisoboti</comment>
     <comment xml:lang="vi">báo cáo KCrash</comment>
     <comment xml:lang="zh_CN">KCrash 报告</comment>
     <comment xml:lang="zh_TW">KCrash 報告</comment>
