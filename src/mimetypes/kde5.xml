@@ -267,7 +267,6 @@ Notes:
     <comment xml:lang="bs">Adapter KHTML Ekstenzije</comment>
     <comment xml:lang="ca">Adaptador de l'extensió KHTML</comment>
     <comment xml:lang="ca@valencia">Adaptador de l'extensió KHTML</comment>
-    <comment xml:lang="cs">Adaptér pro KHTML rozšíření</comment>
     <comment xml:lang="cy">Addaswr Estyniad KHTML</comment>
     <comment xml:lang="de">Adapter für KHTML-Erweiterungen</comment>
     <comment xml:lang="el">Προσαρμογέας επέκτασης KHTML</comment>
@@ -506,7 +505,6 @@ Notes:
     <comment xml:lang="bs">Kugar šablon izvještaja</comment>
     <comment xml:lang="ca">Plantilla d'informe del Kugar</comment>
     <comment xml:lang="ca@valencia">Plantilla d'informe del Kugar</comment>
-    <comment xml:lang="cs">Šablona hlášení Kugar</comment>
     <comment xml:lang="cy">Templed adroddiad Kugar</comment>
     <comment xml:lang="de">Kugar-Berichtsvorlage</comment>
     <comment xml:lang="el">Πρότυπο αναφοράς Kugar</comment>
@@ -1092,7 +1090,6 @@ Notes:
     <comment xml:lang="bs">RealAudio dodatak fajla</comment>
     <comment xml:lang="ca">Fitxer de connector RealAudio</comment>
     <comment xml:lang="ca@valencia">Fitxer de connector RealAudio</comment>
-    <comment xml:lang="cs">Soubor modulu RealAudio</comment>
     <comment xml:lang="cy">Ffeil mewnbillgyn RealAudio</comment>
     <comment xml:lang="de">RealAudio-Moduldatei</comment>
     <comment xml:lang="el">Αρχείο προσθέτου RealAudio</comment>
