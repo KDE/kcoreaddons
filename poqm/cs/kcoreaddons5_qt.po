@@ -127,11 +127,17 @@ msgid "Artistic License"
 msgstr "Umělecká licence"
 
 #: lib/kaboutdata.cpp:337
+#, fuzzy
+#| msgctxt "KAboutLicense|@item license (short name)"
+#| msgid "QPL v1.0"
 msgctxt "KAboutLicense|@item license (short name)"
 msgid "QPL v1.0"
 msgstr "QPL v1.0"
 
 #: lib/kaboutdata.cpp:338
+#, fuzzy
+#| msgctxt "KAboutLicense|@item license"
+#| msgid "Q Public License"
 msgctxt "KAboutLicense|@item license"
 msgid "Q Public License"
 msgstr "Q veřejná licence"
@@ -255,7 +261,9 @@ msgid "KPluginFactory could not create a %1 instance from %2"
 msgstr "KPluginFactory nemohla vytvořit %1 instanci z %2"
 
 #: lib/plugin/kpluginloader.cpp:109
-#, qt-format
+#, fuzzy, qt-format
+#| msgctxt "KPluginLoader|"
+#| msgid "The library %1 does not offer a KPluginFactory."
 msgctxt "KPluginLoader|"
 msgid "The library %1 does not offer a KPluginFactory."
 msgstr "Knihovna '%1' neposkytuje KPluginFactory."
