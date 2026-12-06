@@ -1,24 +1,7 @@
 # SPDX-FileCopyrightText: 2023 Alexander Lohnau <alexander.lohnau@gmx.de>
 # SPDX-License-Identifier: BSD-2-Clause
-#
-# kcoreaddons_add_plugin(plugin_name
-#     [SOURCES <src> [<src> [...]]] # optional since 5.83, required before
-#     [STATIC]
-#     [INSTALL_NAMESPACE "servicename"]
-# )
-#
-# This macro helps simplifying the creation of plugins for KPluginFactory
-# based systems.
-# It will create a plugin given the SOURCES list and the INSTALL_NAMESPACE so that
-# the plugin is installed with the rest of the plugins from the same sub-system,
-# within ${KDE_INSTALL_PLUGINDIR}.
-# Since 5.89 the macro supports static plugins by passing in the STATIC option.
-#
-# Example:
-#   kcoreaddons_add_plugin(kdeconnect_share SOURCES ${kdeconnect_share_SRCS} INSTALL_NAMESPACE "kdeconnect")
-#
-# Since 5.10.0
 
+# see kcoreaddons-cmake.qdoc for documentation
 function(kcoreaddons_add_plugin plugin)
     set(options STATIC)
     set(oneValueArgs INSTALL_NAMESPACE)
@@ -77,15 +60,7 @@ function(kcoreaddons_add_plugin plugin)
     endif()
 endfunction()
 
-# This macro imports the plugins for the given namespace that were
-# registered using the kcoreaddons_add_plugin function.
-# This includes the initialization statements and linking the plugins to the given target.
-#
-# In case the plugins are used in both the executable and multiple autotests it it recommended to
-# bundle the static plugins in a shared lib for the autotests. In case of shared libs the plugin registrations
-# will take effect when the test link against it.
-#
-# Since 5.89
+# see kcoreaddons-cmake.qdoc for documentation
 function(kcoreaddons_target_static_plugins app_target)
     cmake_parse_arguments(ARGS "" "LINK_OPTION;NAMESPACE;TARGETS" "" ${ARGN})
     if ((ARGS_TARGETS AND ARGS_NAMESPACE) OR (NOT ARGS_NAMESPACE AND NOT ARGS_TARGETS))

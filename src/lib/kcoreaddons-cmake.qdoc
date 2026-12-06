@@ -1,0 +1,71 @@
+/*!
+\group cmake-commands-kcoreaddons
+\title CMake Commands in KCoreAddons
+\brief Lists CMake commands defined in KF6::CoreAddons.
+
+The following CMake commands are defined when KF6::CoreAddons is loaded, for instance
+with
+
+\code
+find_package(KF6CoreAddons)
+\endcode
+*/
+
+/*!
+\page kcoreaddons-cmake-kcoreaddons-add-plugin.html
+\ingroup cmake-commands-kcoreaddons
+
+\title kcoreaddons_add_plugin
+\keyword kcoreaddons_add_plugin()
+
+\summary {Create plugins}
+
+\section1 Synopsis
+
+\badcode
+kcoreaddons_add_plugin(plugin_name
+    [SOURCES <src> [<src> [...]]] # optional since 5.83, required before
+    [STATIC]
+    [INSTALL_NAMESPACE "servicename"]
+)
+\endcode
+
+\section1 Description
+
+This macro helps simplifying the creation of plugins for KPluginFactory based systems.
+It will create a plugin given the SOURCES list and the INSTALL_NAMESPACE so that
+the plugin is installed with the rest of the plugins from the same sub-system,
+within ${KDE_INSTALL_PLUGINDIR}.
+
+Since 5.89 the macro supports static plugins by passing in the STATIC option.
+
+Example:
+
+\badcode
+kcoreaddons_add_plugin(kdeconnect_share SOURCES ${kdeconnect_share_SRCS} INSTALL_NAMESPACE "kdeconnect")
+\endcode
+
+\since 5.10.0
+*/
+
+/*!
+ \page kcoreaddons-cmake-kcoreaddons-target-static-plugins.html
+ \ingroup cmake-commands-kcoreaddons
+
+ \title kcoreaddons_target_static_plugins
+ \keyword kcoreaddons_target_static_plugins()
+
+ \summary {Import static plugins}
+
+ \section1 Description
+
+ This macro imports the plugins for the given namespace that were
+ registered using the kcoreaddons_add_plugin function.
+ This includes the initialization statements and linking the plugins to the given target.
+
+ In case the plugins are used in both the executable and multiple autotests it it recommended to
+ bundle the static plugins in a shared lib for the autotests. In case of shared libs the plugin registrations
+ will take effect when the test link against it.
+
+ \since 5.89
+*/

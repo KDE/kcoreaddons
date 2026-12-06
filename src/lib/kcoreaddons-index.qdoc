@@ -22,5 +22,6 @@
     \list
         \li \l{KCoreAddons C++ Classes}
         \li \l{KCoreAddons QML Types}
+        \li \l{CMake Commands in KCoreAddons}
     \endlist
 */
