@@ -61,7 +61,7 @@ msgstr "FUSE"
 #: lib/io/kfilesystemtype.cpp:323
 msgctxt "KFileSystemType|"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #: lib/kaboutdata.cpp:283
 #, qt-format
