@@ -715,7 +715,7 @@ Notes:
     <comment xml:lang="be">Дакумент Calligra Plan</comment>
     <comment xml:lang="be@latin">Dakumient Calligra Plan</comment>
     <comment xml:lang="bg">Документ за управление на проекта на Calligra Plan</comment>
-    <comment xml:lang="bs">Calligra Plan dokument upravljanja projektima</comment>
+    <comment xml:lang="bs">Calligra Plan dokument za upravljanje projektima</comment>
     <comment xml:lang="ca">Document per a la gestió de projectes del Calligra Plan</comment>
     <comment xml:lang="ca@valencia">Document per a la gestió de projectes de Calligra Plan</comment>
     <comment xml:lang="cs">Dokument pro správu projektů Calligra Plan</comment>
@@ -865,7 +865,7 @@ Notes:
     <comment xml:lang="be">Дакумент KPlato</comment>
     <comment xml:lang="be@latin">Dakumient KPlato</comment>
     <comment xml:lang="bg">Документ за управление на проекти на KPlato</comment>
-    <comment xml:lang="bs">KPlato dokument upravljanja projektom</comment>
+    <comment xml:lang="bs">KPlato dokument za upravljanje projektima</comment>
     <comment xml:lang="ca">Document per a la gestió de projectes del KPlato</comment>
     <comment xml:lang="ca@valencia">Document per a la gestió de projectes de KPlato</comment>
     <comment xml:lang="cs">Dokument řízení projektů v KPlato</comment>
@@ -940,7 +940,7 @@ Notes:
     <comment xml:lang="be">Пакет работ KPlato</comment>
     <comment xml:lang="be@latin">Pakunak rabot KPlato</comment>
     <comment xml:lang="bg">KPlato работен пакет за управление на проекти</comment>
-    <comment xml:lang="bs">KPlato radni paket upravljanja projektom</comment>
+    <comment xml:lang="bs">KPlato radni paket za upravljanje projektima</comment>
     <comment xml:lang="ca">Paquet de treball per a la gestió de projectes del KPlato</comment>
     <comment xml:lang="ca@valencia">Paquet de treball per a la gestió de projectes de KPlato</comment>
     <comment xml:lang="cs">Pracovní balíček řízení projektů v KPlato</comment>
@@ -1091,7 +1091,7 @@ Notes:
     <comment xml:lang="be">вэб-архіў</comment>
     <comment xml:lang="be@latin">veb-archiŭ</comment>
     <comment xml:lang="bg">уеб архив</comment>
-    <comment xml:lang="bs">veb arhiva</comment>
+    <comment xml:lang="bs">web-arhiva</comment>
     <comment xml:lang="ca">Arxiu web</comment>
     <comment xml:lang="ca@valencia">Arxiu web</comment>
     <comment xml:lang="cs">webový archiv</comment>
@@ -1484,6 +1484,7 @@ Notes:
     <comment xml:lang="be">Шаснаццатковы файл аб'екта Intel®</comment>
     <comment xml:lang="be@latin">Šasnaccatkovy fajl abjekta Intel®</comment>
     <comment xml:lang="bg">Шестнадесетичен обектен файл на Intel®</comment>
+    <comment xml:lang="bs">Intel® heksadecimalna objektna datoteka</comment>
     <comment xml:lang="ca">Fitxer objecte hexadecimal d'Intel®</comment>
     <comment xml:lang="ca@valencia">Fitxer objecte hexadecimal d'Intel®</comment>
     <comment xml:lang="cs">Intel® hexadecimální objektový soubor</comment>
@@ -1559,7 +1560,7 @@ Notes:
     <comment xml:lang="be">Спіс убудоў загрузчыка файлаў Kate</comment>
     <comment xml:lang="be@latin">Spis ubudoŭ zahruzčyka fajlaŭ Kate</comment>
     <comment xml:lang="bg">Списък на приставки за зареждане на списък с файлове на Kate</comment>
-    <comment xml:lang="bs">Kate lista fajlova za učitavanje liste dodataka</comment>
+    <comment xml:lang="bs">Kate spisak datoteka (dodatak za učitavanje spiskova)</comment>
     <comment xml:lang="ca">Llista de connector carregador de la llista de fitxers del Kate</comment>
     <comment xml:lang="ca@valencia">Llista de connector carregador de la llista de fitxers de Kate</comment>
     <comment xml:lang="cs">Seznam souborů pro načítání seznamů modulů Kate</comment>
@@ -1635,7 +1636,7 @@ Notes:
     <comment xml:lang="be">файл нот abc</comment>
     <comment xml:lang="be@latin">fajl not abc</comment>
     <comment xml:lang="bg">abc музикална нотация файл</comment>
-    <comment xml:lang="bs">abc muzički notni fajl</comment>
+    <comment xml:lang="bs">abc datoteka muzičkog zapisa</comment>
     <comment xml:lang="ca">Fitxer de notació musical abc</comment>
     <comment xml:lang="ca@valencia">Fitxer de notació musical abc</comment>
     <comment xml:lang="cs">Soubor hudební notace abc</comment>
@@ -1794,7 +1795,7 @@ Notes:
     <comment xml:lang="be">Сервер Windows</comment>
     <comment xml:lang="be@latin">Siervier Windows</comment>
     <comment xml:lang="bg">Сървър на Windows</comment>
-    <comment xml:lang="bs">Vindovs server</comment>
+    <comment xml:lang="bs">Windows server</comment>
     <comment xml:lang="ca">Servidor de Windows</comment>
     <comment xml:lang="ca@valencia">Servidor de Windows</comment>
     <comment xml:lang="cs">Windows server</comment>
@@ -1870,7 +1871,7 @@ Notes:
     <comment xml:lang="be">Працоўная група Windows</comment>
     <comment xml:lang="be@latin">Pracoŭnaja hrupa Windows</comment>
     <comment xml:lang="bg">Работна група на Windows</comment>
-    <comment xml:lang="bs">Vindovs radna grupa</comment>
+    <comment xml:lang="bs">Windows radna grupa</comment>
     <comment xml:lang="ca">Treball en grup de Windows</comment>
     <comment xml:lang="ca@valencia">Treball en grup de Windows</comment>
     <comment xml:lang="cs">Pracovní skupina Windows</comment>
@@ -2177,7 +2178,7 @@ Notes:
     <comment xml:lang="be">Файл Kommander</comment>
     <comment xml:lang="be@latin">Fajl Kommander</comment>
     <comment xml:lang="bg">Файл Kommander</comment>
-    <comment xml:lang="bs">Kommander fajl</comment>
+    <comment xml:lang="bs">Kommander datoteka</comment>
     <comment xml:lang="ca">Fitxer del Kommander</comment>
     <comment xml:lang="ca@valencia">Fitxer del Kommander</comment>
     <comment xml:lang="cs">Soubor Kommanderu</comment>
@@ -2646,7 +2647,7 @@ Notes:
     <comment xml:lang="be">Фігура Dr. Geo</comment>
     <comment xml:lang="be@latin">Fihura Dr. Geo</comment>
     <comment xml:lang="bg">Dr. Geo фигура</comment>
-    <comment xml:lang="bs">Dr Geo figura</comment>
+    <comment xml:lang="bs">Dr. Geo figura</comment>
     <comment xml:lang="ca">Figura del Dr. Geo</comment>
     <comment xml:lang="ca@valencia">Figura del Dr. Geo</comment>
     <comment xml:lang="cs">Obrázek Dr. Geo</comment>
@@ -3030,7 +3031,7 @@ Notes:
     <comment xml:lang="be">Файл KmPlot</comment>
     <comment xml:lang="be@latin">Fajl KmPlot</comment>
     <comment xml:lang="bg">Файл KmPlot</comment>
-    <comment xml:lang="bs">KmPlot fajl</comment>
+    <comment xml:lang="bs">KmPlot datoteka</comment>
     <comment xml:lang="ca">Fitxer del KmPlot</comment>
     <comment xml:lang="ca@valencia">Fitxer de KmPlot</comment>
     <comment xml:lang="cs">Soubor KmPlot</comment>
@@ -3182,7 +3183,7 @@ Notes:
     <comment xml:lang="be">Дамп профілю Cachegrind / Callgrind</comment>
     <comment xml:lang="be@latin">Damp profiliu Cachegrind / Callgrind</comment>
     <comment xml:lang="bg">dump на профила на Cachegrind/Callgrind</comment>
-    <comment xml:lang="bs">Cachegrind/Callgrind profil deponija</comment>
+    <comment xml:lang="bs">Cachegrind/Callgrind ispis profila</comment>
     <comment xml:lang="ca">Bolcat d'anàlisi de rendiment del Cachegrind/Callgrind</comment>
     <comment xml:lang="ca@valencia">Bolcat d'anàlisi de rendiment de Cachegrind/Callgrind</comment>
     <comment xml:lang="cs">Výpis profilu Cachegrind/Callgrind</comment>
@@ -3257,7 +3258,7 @@ Notes:
     <comment xml:lang="be">Файл Umbrello UML Modeller</comment>
     <comment xml:lang="be@latin">Fajl Umbrello UML Modeller</comment>
     <comment xml:lang="bg">Файл Umbrello UML Modeller</comment>
-    <comment xml:lang="bs">Umbrello UML Modeller fajl</comment>
+    <comment xml:lang="bs">Umbrello UML Modeller datoteka</comment>
     <comment xml:lang="ca">Fitxer del modelador UML Umbrello</comment>
     <comment xml:lang="ca@valencia">Fitxer del modelador UML Umbrello</comment>
     <comment xml:lang="cs">Soubor Umbrello UML Modeller</comment>
@@ -3335,7 +3336,7 @@ Notes:
     <comment xml:lang="be">Спасылка Windows</comment>
     <comment xml:lang="be@latin">Spasylka Windows</comment>
     <comment xml:lang="bg">Връзка на Windows</comment>
-    <comment xml:lang="bs">Vindovs veza</comment>
+    <comment xml:lang="bs">Windows prečica</comment>
     <comment xml:lang="ca">Enllaç de Windows</comment>
     <comment xml:lang="ca@valencia">Enllaç de Windows</comment>
     <comment xml:lang="cs">Odkaz Windows</comment>
@@ -3643,7 +3644,7 @@ Notes:
     <comment xml:lang="be">Фармат Microsoft Media</comment>
     <comment xml:lang="be@latin">Farmat Microsoft Media</comment>
     <comment xml:lang="bg">Microsoft Media Format</comment>
-    <comment xml:lang="bs">Majkrosoft Medija Format</comment>
+    <comment xml:lang="bs">Microsoft medijski format</comment>
     <comment xml:lang="ca">Format multimèdia de Microsoft</comment>
     <comment xml:lang="ca@valencia">Format multimèdia de Microsoft</comment>
     <comment xml:lang="cs">Microsoft Media Format</comment>
@@ -3878,7 +3879,7 @@ Notes:
     <comment xml:lang="be">Параметры KConfigXT</comment>
     <comment xml:lang="be@latin">Paramietry KConfigXT</comment>
     <comment xml:lang="bg">Опции за конфигуриране на KConfigXT</comment>
-    <comment xml:lang="bs">KConfigXT Opcije za Konfigurisanje</comment>
+    <comment xml:lang="bs">KConfigXT opcije podešavanja</comment>
     <comment xml:lang="ca">Opcions de configuració del KConfigXT</comment>
     <comment xml:lang="ca@valencia">Opcions de configuració del KConfigXT</comment>
     <comment xml:lang="cs">Možnosti nastavení KConfigXT</comment>
@@ -3959,7 +3960,7 @@ Notes:
     <comment xml:lang="be">Параметры для стварэння кода KConfigXT</comment>
     <comment xml:lang="be@latin">Paramietry dlia stvarennia koda KConfigXT</comment>
     <comment xml:lang="bg">Опции за генериране на код на KConfigXT</comment>
-    <comment xml:lang="bs">KConfigXT Opcije za Generisanje Koda</comment>
+    <comment xml:lang="bs">KConfigXT opcije za generisanje koda</comment>
     <comment xml:lang="ca">Opcions de generació de codi del KConfigXT</comment>
     <comment xml:lang="ca@valencia">Opcions de generació de codi del KConfigXT</comment>
     <comment xml:lang="cs">Volby generování kódu KConfigXT</comment>
@@ -4036,7 +4037,7 @@ Notes:
     <comment xml:lang="be">Дэкларацыя інтэрфейсу карыстальніка KXMLGUI</comment>
     <comment xml:lang="be@latin">Deklaracyja interfiejsu karystaĺnika KXMLGUI</comment>
     <comment xml:lang="bg">Декларация за потребителския интерфейс на KXMLGUI</comment>
-    <comment xml:lang="bs">KXMLGUI UI Deklaracija</comment>
+    <comment xml:lang="bs">KXMLGUI deklaracija korisničkog interfejsa</comment>
     <comment xml:lang="ca">Declaració d'IU del KXMLGUI</comment>
     <comment xml:lang="ca@valencia">Declaració d'IU del KXMLGUI</comment>
     <comment xml:lang="cs">Deklarace KXMLGUI UI</comment>
@@ -4118,7 +4119,7 @@ Notes:
     <comment xml:lang="be">Дэкларацыя KNotification</comment>
     <comment xml:lang="be@latin">Deklaracyja KNotification</comment>
     <comment xml:lang="bg">Декларация на KNotification</comment>
-    <comment xml:lang="bs">KNotification Deklaracija</comment>
+    <comment xml:lang="bs">KNotification deklaracija</comment>
     <comment xml:lang="ca">Declaració del KNotification</comment>
     <comment xml:lang="ca@valencia">Declaració del KNotification</comment>
     <comment xml:lang="cs">Deklarace KNotification</comment>
@@ -4195,7 +4196,7 @@ Notes:
     <comment xml:lang="be">Справаздача KCrash</comment>
     <comment xml:lang="be@latin">Spravazdača KCrash</comment>
     <comment xml:lang="bg">Доклад KCrash</comment>
-    <comment xml:lang="bs">KCrash Izvještaj</comment>
+    <comment xml:lang="bs">KCrash izvještaj o padu programa</comment>
     <comment xml:lang="ca">Informe del KCrash</comment>
     <comment xml:lang="ca@valencia">Informe del KCrash</comment>
     <comment xml:lang="cs">Report KCrash</comment>
