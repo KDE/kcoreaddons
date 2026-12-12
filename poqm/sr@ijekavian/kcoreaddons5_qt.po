@@ -3,13 +3,14 @@
 # Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004, 2005.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017.
 # Dalibor Djuric <daliborddjuric@gmail.com>, 2009, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kcoreaddons5_qt\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2017-10-14 23:06+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-10-07 15:30+0200\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
 "MIME-Version: 1.0\n"
@@ -25,47 +26,47 @@ msgstr ""
 #: lib/io/kfilesystemtype.cpp:243
 msgctxt "KFileSystemType|"
 msgid "NFS"
-msgstr ""
+msgstr "НФС"
 
 #: lib/io/kfilesystemtype.cpp:245
 msgctxt "KFileSystemType|"
 msgid "SMB"
-msgstr ""
+msgstr "СМБ"
 
 #: lib/io/kfilesystemtype.cpp:247
 msgctxt "KFileSystemType|"
 msgid "FAT"
-msgstr ""
+msgstr "ФАТ"
 
 #: lib/io/kfilesystemtype.cpp:249
 msgctxt "KFileSystemType|"
 msgid "RAMFS"
-msgstr ""
+msgstr "РАМФС"
 
 #: lib/io/kfilesystemtype.cpp:251
 msgctxt "KFileSystemType|"
 msgid "Other"
-msgstr ""
+msgstr "друго"
 
 #: lib/io/kfilesystemtype.cpp:253
 msgctxt "KFileSystemType|"
 msgid "NTFS"
-msgstr ""
+msgstr "НТФС"
 
 #: lib/io/kfilesystemtype.cpp:255
 msgctxt "KFileSystemType|"
 msgid "ExFAT"
-msgstr ""
+msgstr "ексФАТ"
 
 #: lib/io/kfilesystemtype.cpp:257
 msgctxt "KFileSystemType|"
 msgid "FUSE"
-msgstr ""
+msgstr "ФУСЕ"
 
 #: lib/io/kfilesystemtype.cpp:259
 msgctxt "KFileSystemType|"
 msgid "Unknown"
-msgstr ""
+msgstr "непознато"
 
 #: lib/kaboutdata.cpp:265
 msgctxt "KAboutLicense|"
@@ -97,7 +98,7 @@ msgstr "Гнуова Општа јавна лиценца, верзија 2"
 #: lib/kaboutdata.cpp:325
 msgctxt "KAboutLicense|@item license (short name)"
 msgid "LGPL v2"
-msgstr "МОЈЛ в3"
+msgstr "МОЈЛ в2"
 
 #: lib/kaboutdata.cpp:326
 msgctxt "KAboutLicense|@item license"
@@ -183,12 +184,13 @@ msgid ""
 "org</a></p>"
 msgstr ""
 "<html><p>О преводу КДЕ‑а на српски језик можете читати на страницама <a "
-"href='http://sr.l10n.kde.org'>sr.l10n.kde.org</a>. Међу њима се налазе <a "
-"href='http://sr.l10n.kde.org/pojmovnik.php'>појмовник</a> и <a href='http://"
-"sr.l10n.kde.org/trapnakron/'>трапнакрон</a>, који вам могу послужити да "
-"разјасните појмове и повежете преведене с изворним изразима када год вам то "
-"затреба.</p><p>За детаљније информације о локализацији КДЕ‑а уопште, "
-"посјетите <a href='https://l10n.kde.org'>https://l10n.kde.org</a>.</p></html>"
+"href='https://sr.l10n.kde.org'>sr.l10n.kde.org</a>. Међу њима се налазе <a "
+"href='https://sr.l10n.kde.org/pojmovnik.php'>појмовник</a> и <a "
+"href='https://sr.l10n.kde.org/trapnakron/'>трапнакрон</a>, који вам могу "
+"послужити да разјасните појмове и повежете преведене с изворним изразима "
+"када год вам то затреба.</p><p>За детаљније информације о локализацији КДЕ‑а "
+"уопште, посјетите <a href='https://l10n.kde.org'>https://l10n.kde.org</a>.</"
+"p></html>"
 
 #: lib/kaboutdata.cpp:1232
 msgctxt "KAboutData CLI|"
@@ -236,18 +238,16 @@ msgstr "Пријавите грешке на %1."
 #, qt-format
 msgctxt "KPluginFactory|"
 msgid "Could not find plugin %1"
-msgstr ""
+msgstr "Не могу да нађем прикључак %1"
 
 #: lib/plugin/kpluginfactory.cpp:50
 #, qt-format
 msgctxt "KPluginFactory|"
 msgid "Could not load plugin from %1: %2"
-msgstr ""
+msgstr "Не могу да учитам прикључак из %1: %2"
 
 #: lib/plugin/kpluginfactory.cpp:61
-#, fuzzy, qt-format
-#| msgctxt "KPluginLoader|"
-#| msgid "The library %1 does not offer a KPluginFactory."
+#, qt-format
 msgctxt "KPluginFactory|"
 msgid "The library %1 does not offer a KPluginFactory."
 msgstr "Библиотека %1 не нуди KPluginFactory."
@@ -256,7 +256,7 @@ msgstr "Библиотека %1 не нуди KPluginFactory."
 #, qt-format
 msgctxt "KPluginFactory|"
 msgid "KPluginFactory could not create a %1 instance from %2"
-msgstr ""
+msgstr "KPluginFactory не може да направи примјерак %1 из %2"
 
 #: lib/plugin/kpluginloader.cpp:109
 #, qt-format
@@ -267,156 +267,156 @@ msgstr "Библиотека %1 не нуди KPluginFactory."
 #: lib/util/kformatprivate.cpp:100
 msgctxt "KFormat|SI prefix for 10^⁻24"
 msgid "y"
-msgstr ""
+msgstr "y"
 
 #: lib/util/kformatprivate.cpp:101
 msgctxt "KFormat|SI prefix for 10^⁻21"
 msgid "z"
-msgstr ""
+msgstr "z"
 
 #: lib/util/kformatprivate.cpp:102
 msgctxt "KFormat|SI prefix for 10^⁻18"
 msgid "a"
-msgstr ""
+msgstr "a"
 
 #: lib/util/kformatprivate.cpp:103
 msgctxt "KFormat|SI prefix for 10^⁻15"
 msgid "f"
-msgstr ""
+msgstr "f"
 
 #: lib/util/kformatprivate.cpp:104
 msgctxt "KFormat|SI prefix for 10^⁻12"
 msgid "p"
-msgstr ""
+msgstr "p"
 
 #: lib/util/kformatprivate.cpp:105
 msgctxt "KFormat|SI prefix for 10^⁻9"
 msgid "n"
-msgstr ""
+msgstr "n"
 
 #: lib/util/kformatprivate.cpp:106
 msgctxt "KFormat|SI prefix for 10^⁻6"
 msgid "µ"
-msgstr ""
+msgstr "µ"
 
 #: lib/util/kformatprivate.cpp:107
 msgctxt "KFormat|SI prefix for 10^⁻3"
 msgid "m"
-msgstr ""
+msgstr "m"
 
 #: lib/util/kformatprivate.cpp:109
 msgctxt "KFormat|SI prefix for 10^3"
 msgid "k"
-msgstr ""
+msgstr "k"
 
 #: lib/util/kformatprivate.cpp:109
 msgctxt "KFormat|IEC binary prefix for 2^10"
 msgid "Ki"
-msgstr ""
+msgstr "Ki"
 
 #: lib/util/kformatprivate.cpp:110
 msgctxt "KFormat|SI prefix for 10^6"
 msgid "M"
-msgstr ""
+msgstr "M"
 
 #: lib/util/kformatprivate.cpp:110
 msgctxt "KFormat|IEC binary prefix for 2^20"
 msgid "Mi"
-msgstr ""
+msgstr "Mi"
 
 #: lib/util/kformatprivate.cpp:111
 msgctxt "KFormat|SI prefix for 10^9"
 msgid "G"
-msgstr ""
+msgstr "G"
 
 #: lib/util/kformatprivate.cpp:111
 msgctxt "KFormat|IEC binary prefix for 2^30"
 msgid "Gi"
-msgstr ""
+msgstr "Gi"
 
 #: lib/util/kformatprivate.cpp:112
 msgctxt "KFormat|SI prefix for 10^12"
 msgid "T"
-msgstr ""
+msgstr "T"
 
 #: lib/util/kformatprivate.cpp:112
 msgctxt "KFormat|IEC binary prefix for 2^40"
 msgid "Ti"
-msgstr ""
+msgstr "Ti"
 
 #: lib/util/kformatprivate.cpp:113
 msgctxt "KFormat|SI prefix for 10^15"
 msgid "P"
-msgstr ""
+msgstr "P"
 
 #: lib/util/kformatprivate.cpp:113
 msgctxt "KFormat|IEC binary prefix for 2^50"
 msgid "Pi"
-msgstr ""
+msgstr "Pi"
 
 #: lib/util/kformatprivate.cpp:114
 msgctxt "KFormat|SI prefix for 10^18"
 msgid "E"
-msgstr ""
+msgstr "E"
 
 #: lib/util/kformatprivate.cpp:114
 msgctxt "KFormat|IEC binary prefix for 2^60"
 msgid "Ei"
-msgstr ""
+msgstr "Ei"
 
 #: lib/util/kformatprivate.cpp:115
 msgctxt "KFormat|SI prefix for 10^21"
 msgid "Z"
-msgstr ""
+msgstr "Z"
 
 #: lib/util/kformatprivate.cpp:115
 msgctxt "KFormat|IEC binary prefix for 2^70"
 msgid "Zi"
-msgstr ""
+msgstr "Zi"
 
 #: lib/util/kformatprivate.cpp:116
 msgctxt "KFormat|SI prefix for 10^24"
 msgid "Y"
-msgstr ""
+msgstr "Y"
 
 #: lib/util/kformatprivate.cpp:116
 msgctxt "KFormat|IEC binary prefix for 2^80"
 msgid "Yi"
-msgstr ""
+msgstr "Yi"
 
 #: lib/util/kformatprivate.cpp:125
 msgctxt "KFormat|Symbol of binary digit"
 msgid "bit"
-msgstr ""
+msgstr "bit"
 
 #: lib/util/kformatprivate.cpp:128
 msgctxt "KFormat|Symbol of byte"
 msgid "B"
-msgstr ""
+msgstr "B"
 
 #: lib/util/kformatprivate.cpp:131
 msgctxt "KFormat|Symbol of meter"
 msgid "m"
-msgstr ""
+msgstr "m"
 
 #: lib/util/kformatprivate.cpp:134
 msgctxt "KFormat|Symbol of hertz"
 msgid "Hz"
-msgstr ""
+msgstr "Hz"
 
 #. value without prefix, format "<val> <unit>"
 #: lib/util/kformatprivate.cpp:143
 #, qt-format
 msgctxt "KFormat|no Prefix"
 msgid "%1 %2"
-msgstr ""
+msgstr "%1 %2"
 
 #. value with prefix, format "<val> <prefix><unit>"
 #: lib/util/kformatprivate.cpp:162
 #, qt-format
 msgctxt "KFormat|MetricBinaryDialect"
 msgid "%1 %2%3"
-msgstr ""
+msgstr "%1 %2%3"
 
 #. MetricBinaryDialect size in bytes
 #: lib/util/kformatprivate.cpp:212
@@ -647,7 +647,7 @@ msgstr "%1ч%2м%3с"
 #, qt-format
 msgctxt "KFormat|"
 msgid "%1:%2.%3"
-msgstr "%1.%2.%3"
+msgstr "%1.%2,%3"
 
 #. @item:intext Duration format minutes and seconds
 #. ----------
@@ -770,13 +770,9 @@ msgid "Invalid date"
 msgstr "лош датум"
 
 #: lib/util/kformatprivate.cpp:488
-#, fuzzy
-#| msgctxt "KFormat|"
-#| msgid "%n day(s)"
-#| msgid_plural "%n day(s)"
 msgctxt "KFormat|"
 msgid "In two days"
-msgstr "%n дан"
+msgstr "прекосутра"
 
 #: lib/util/kformatprivate.cpp:490
 msgctxt "KFormat|"
@@ -796,57 +792,48 @@ msgstr "јуче"
 #: lib/util/kformatprivate.cpp:496
 msgctxt "KFormat|"
 msgid "Two days ago"
-msgstr ""
+msgstr "прекјуче"
 
 #: lib/util/kformatprivate.cpp:510
 msgctxt "KFormat|"
 msgid "Just now"
-msgstr ""
+msgstr "управо сада"
 
 #. @item:intext %1 is a whole number
 #: lib/util/kformatprivate.cpp:515
-#, fuzzy, qt-format
-#| msgctxt "KFormat|"
-#| msgid "%n minute(s)"
-#| msgid_plural "%n minute(s)"
+#, qt-format
 msgctxt "KFormat|"
 msgid "%n minute(s) ago"
 msgid_plural "%n minute(s) ago"
-msgstr[0] "%n минут"
-msgstr[1] "%n минута"
-msgstr[2] "%n минута"
+msgstr[0] "прије %n минут"
+msgstr[1] "прије %n минута"
+msgstr[2] "прије %n минута"
 
 #. relative datetime with %1 result of QLocale.toString(date, format) or formatRelativeDate and %2 result of QLocale.toString(time, timeformatType) If this does not fit the grammar of your language please contact the i18n team to solve the problem
 #: lib/util/kformatprivate.cpp:531
-#, fuzzy, qt-format
-#| msgctxt "KFormat|"
-#| msgid "%1 and %2"
+#, qt-format
 msgctxt "KFormat|"
 msgid "%1 at %2"
-msgstr "%1 и %2"
+msgstr "%1 у %2"
 
 #: lib/util/klistopenfilesjob_unix.cpp:39
 #, qt-format
 msgctxt "QObject|"
 msgid "Path %1 doesn't exist"
-msgstr ""
+msgstr "Путања %1 не постоји"
 
 #: lib/util/klistopenfilesjob_unix.cpp:46
 msgctxt "QObject|"
 msgid "Could not find lsof executable in PATH:"
-msgstr ""
+msgstr "Не могу да нађем извршни фајл lsof у промјенљивој PATH:"
 
 #: lib/util/klistopenfilesjob_unix.cpp:55
 #, qt-format
 msgctxt "QObject|"
 msgid "Failed to execute `lsof'. Error code %1"
-msgstr ""
+msgstr "Не могу да извршим наредбу lsof. Кôд грешке %1"
 
 #: lib/util/klistopenfilesjob_win.cpp:27
 msgctxt "QObject|"
 msgid "KListOpenFilesJob is not supported on Windows"
-msgstr ""
-
-#~ msgctxt "KFormat|"
-#~ msgid "%1, %2"
-#~ msgstr "%1, %2"
+msgstr "KListOpenFilesJob није подржан на Виндоузу"
