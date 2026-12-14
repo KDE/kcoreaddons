@@ -23,6 +23,7 @@ QTEST_MAIN(KListOpenFilesJobTest)
 void initLocale()
 {
     qputenv("LC_ALL", "en_US.utf-8");
+    qputenv("LANGUAGE", "en");
 }
 
 Q_CONSTRUCTOR_FUNCTION(initLocale)

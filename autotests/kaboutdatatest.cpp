@@ -20,6 +20,7 @@ void initLocale()
 {
 #ifndef Q_OS_WIN
     qputenv("LC_ALL", "en_US.utf-8");
+    qputenv("LANGUAGE", "en");
 #else
     QLocale::setDefault(QLocale(u"en_US"_s));
 #endif
