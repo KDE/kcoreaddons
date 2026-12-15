@@ -1516,7 +1516,7 @@ Notes:
     <comment xml:lang="ko">Intel® 16진수 개체 파일</comment>
     <comment xml:lang="lg">Fayiro ey'enkozesa ya hekisadeka eya Intel®</comment>
     <comment xml:lang="lt">Intel® šešioliktainio objekto failas</comment>
-    <comment xml:lang="lv">„Intel®“ hexadecimālā objekta datne</comment>
+    <comment xml:lang="lv">„Intel®“ heksadecimālā objekta datne</comment>
     <comment xml:lang="ml">ഇന്റെല്‍® ഹെക്സാഡെസിമല്‍ ഒബ്ജക്റ്റ് ഫയല്‍</comment>
     <comment xml:lang="my">အင်တယ်® ဆယ့်ခြောက်စုဂဏန်း အရာဝတ္တုဖိုင်လ်</comment>
     <comment xml:lang="nan_TW">Intel® 十六進位物件檔案</comment>
@@ -2599,7 +2599,7 @@ Notes:
     <comment xml:lang="ko">Cabri 그림</comment>
     <comment xml:lang="lg">Kifaananyi kya mu Cabri</comment>
     <comment xml:lang="lt">Cabri figūra</comment>
-    <comment xml:lang="lv">„Cabri“ attēls</comment>
+    <comment xml:lang="lv">„Cabri“ figūra</comment>
     <comment xml:lang="ml">കാബ്രി ചിത്രം</comment>
     <comment xml:lang="my">ကက်ဘ်ဘရီရုပ်ပုံ</comment>
     <comment xml:lang="nan_TW">Cabri 圖形</comment>
@@ -2679,7 +2679,7 @@ Notes:
     <comment xml:lang="ko">Dr. Geo 그림</comment>
     <comment xml:lang="lg">Kifaananyi kya mu Dr. Geo</comment>
     <comment xml:lang="lt">Dr. Geo figūra</comment>
-    <comment xml:lang="lv">„Dr. Geo“ attēls</comment>
+    <comment xml:lang="lv">„Dr. Geo“ figūra</comment>
     <comment xml:lang="ml">ഡോ. ജിയോ ചിത്രം</comment>
     <comment xml:lang="my">ဒေါက်တာဂျီယို ရုပ်ပုံ</comment>
     <comment xml:lang="nan_TW">Dr. Geo 圖形</comment>
@@ -2758,7 +2758,7 @@ Notes:
     <comment xml:lang="ko">KGeo 그림</comment>
     <comment xml:lang="lg">Kifaananyi kya mu KGeo</comment>
     <comment xml:lang="lt">KGeo figūra</comment>
-    <comment xml:lang="lv">„KGeo“ attēls</comment>
+    <comment xml:lang="lv">„KGeo“ figūra</comment>
     <comment xml:lang="ml">കെജിയോ ചിത്രം</comment>
     <comment xml:lang="my">ကေဂျီယို ရုပ်ပုံ</comment>
     <comment xml:lang="nan_TW">KGeo 圖形</comment>
@@ -2834,7 +2834,7 @@ Notes:
     <comment xml:lang="ko">Kig 그림</comment>
     <comment xml:lang="lg">Kifaananyi kya mu Kig</comment>
     <comment xml:lang="lt">Kig figūra</comment>
-    <comment xml:lang="lv">„Kig“ attēls</comment>
+    <comment xml:lang="lv">„Kig“ figūra</comment>
     <comment xml:lang="ml">കിഗ് ചിത്രം</comment>
     <comment xml:lang="my">ကေအိုင်ဂျီ ရုပ်ပုံ</comment>
     <comment xml:lang="nan_TW">Kig 圖形</comment>
@@ -3215,7 +3215,7 @@ Notes:
     <comment xml:lang="ko">Cachegrind/Callgrind 프로필 덤프</comment>
     <comment xml:lang="lg">Fayiro ey'ebizuulidwa Cachegrind oba Callgrind</comment>
     <comment xml:lang="lt">Cachegrind/Callgrind profilio kopija</comment>
-    <comment xml:lang="lv">“Cachegrind“/„Callgrind“ profilēšanas dati</comment>
+    <comment xml:lang="lv">„Cachegrind“/„Callgrind“ profilēšanas dati</comment>
     <comment xml:lang="ml">കാഷ്ഗ്രിന്റ്/കാള്‍ഗ്രിന്റ് പ്രൊഫൈല്‍ ഡമ്പ്</comment>
     <comment xml:lang="my">ကေ့ချ်ဂရင်း/ကေားဂရင်း ပရိုဖိုင်လ် ဒေတာအကြမ်း</comment>
     <comment xml:lang="nan_TW">Cachegrind/Callgrind 效能分析倒出</comment>
