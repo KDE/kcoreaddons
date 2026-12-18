@@ -43,7 +43,7 @@ class KPluginMetaDataTest : public QObject
 
     bool m_canMessage = false;
 
-    Q_REQUIRED_RESULT bool doMessagesWork()
+    [[nodiscard]] bool doMessagesWork()
     {
         // Q_SKIP returns, but since this is called in multiple tests we want to return a bool so the caller can
         // return easily.
