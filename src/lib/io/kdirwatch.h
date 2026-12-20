@@ -72,6 +72,22 @@ public:
     Q_DECLARE_FLAGS(WatchModes, WatchMode)
 
     /*!
+     * What changed in a file or directory that dirty() reports.
+     *
+     * \value Content A file was written; for a directory, an entry was added, removed or renamed
+     * \value Attributes The metadata changed without a write, for example the permissions,
+     *        the owner, the link count or the extended attributes
+     *
+     * \since 6.34
+     */
+    enum class Change {
+        Content = 0x01,
+        Attributes = 0x02,
+    };
+    Q_DECLARE_FLAGS(Changes, Change)
+    Q_FLAG(Changes)
+
+    /*!
      * Constructor.
      *
      * Scanning begins immediately when a dir/file watch
@@ -264,7 +280,7 @@ public Q_SLOTS:
     void setCreated(const QString &path);
 
     /*!
-     * Emits dirty().
+     * Emits dirty(), and changed() with both Content and Attributes.
      *
      * \a path the path of the file or directory
      */
@@ -296,6 +312,20 @@ Q_SIGNALS:
     void dirty(const QString &path);
 
     /*!
+     * Emitted after each dirty(), with what changed in \a path.
+     *
+     * Only the inotify backend sees the difference. The other backends, and a caller of
+     * setDirty(), report both Content and Attributes.
+     *
+     * \a path the path of the file or directory
+     *
+     * \a changes what changed since the last notification for \a path
+     *
+     * \since 6.34
+     */
+    void changed(const QString &path, KDirWatch::Changes changes);
+
+    /*!
      * Emitted when a file or directory (being watched explicitly) is created.
      * This is not emitted when creating a file is created in a watched directory.
      *
@@ -313,6 +343,8 @@ Q_SIGNALS:
     void deleted(const QString &path);
 
 private:
+    void emitDirty(const QString &path, Changes changes);
+
     KDirWatchPrivate *d;
     friend class KDirWatchPrivate;
     friend class KDirWatch_UnitTest;
@@ -326,5 +358,6 @@ private:
 KCOREADDONS_EXPORT QDebug operator<<(QDebug debug, const KDirWatch &watch);
 
 Q_DECLARE_OPERATORS_FOR_FLAGS(KDirWatch::WatchModes)
+Q_DECLARE_OPERATORS_FOR_FLAGS(KDirWatch::Changes)
 
 #endif

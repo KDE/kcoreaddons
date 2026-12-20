@@ -342,6 +342,21 @@ void KDirWatchPrivate::inotifyEventReceived()
         const bool wasDirty = e->dirty;
         e->dirty = true;
 
+        KDirWatch::Changes changes;
+        if (event->mask & IN_MODIFY) {
+            changes |= KDirWatch::Change::Content;
+        }
+        if (event->mask & IN_ATTRIB) {
+            changes |= KDirWatch::Change::Attributes;
+        }
+        if (event->mask & (IN_CREATE | IN_MOVED_TO | IN_DELETE | IN_MOVED_FROM)) {
+            // The entries of the directory changed
+            e->m_pendingChanges |= KDirWatch::Change::Content;
+        }
+        if (path.isEmpty()) {
+            e->m_pendingChanges |= changes;
+        }
+
         const QString tpath = e->path + QLatin1Char('/') + path;
 
         qCDebug(KDIRWATCH).nospace() << "got event " << inotifyEventName(event) << " for entry " << e->path
@@ -391,7 +406,7 @@ void KDirWatchPrivate::inotifyEventReceived()
                     emitEvent(e, Created, tpath);
                     qCDebug(KDIRWATCH).nospace() << clients.count() << " instance(s) monitoring the new " << (isDir ? "dir " : "file ") << tpath;
                 }
-                e->m_pendingFileChanges.append(e->path);
+                e->m_pendingFileChanges[e->path] |= KDirWatch::Change::Content;
                 if (!rescan_timer.isActive()) {
                     rescan_timer.start(m_PollInterval); // singleshot
                 }
@@ -428,9 +443,8 @@ void KDirWatchPrivate::inotifyEventReceived()
                 // dirty() for implicitly watched files when WatchFiles has
                 // not been specified - we'll assume they are always interested,
                 // regardless.
-                // Don't worry about duplicates for the time
-                // being; this is handled in slotRescan.
-                e->m_pendingFileChanges.append(tpath);
+                // Several events for one file merge in its entry.
+                e->m_pendingFileChanges[tpath] |= changes;
                 // Avoid stat'ing the directory if only an entry inside it changed.
                 e->dirty = (wasDirty || (path.isEmpty() && (event->mask & IN_ATTRIB)));
             }
@@ -1367,7 +1381,7 @@ int KDirWatchPrivate::scanEntry(Entry *e)
  * and stored pending events. When watching is stopped, the event is
  * added to the pending events.
  */
-void KDirWatchPrivate::emitEvent(Entry *e, int event, const QString &fileName)
+void KDirWatchPrivate::emitEvent(Entry *e, int event, const QString &fileName, KDirWatch::Changes changes)
 {
     QString path(e->path);
     if (!fileName.isEmpty()) {
@@ -1397,6 +1411,8 @@ void KDirWatchPrivate::emitEvent(Entry *e, int event, const QString &fileName)
             continue;
         }
         // not stopped
+        // The kind of a change that happened while the client was stopped is unknown.
+        const KDirWatch::Changes clientChanges = (c.pending & Changed) ? allChanges : changes;
         if (event == NoChange || event == Changed) {
             event |= c.pending;
         }
@@ -1429,8 +1445,8 @@ void KDirWatchPrivate::emitEvent(Entry *e, int event, const QString &fileName)
         if (event & Changed) {
             QMetaObject::invokeMethod(
                 c.instance,
-                [c, path]() {
-                    c.instance->setDirty(path);
+                [c, path, clientChanges]() {
+                    c.instance->emitDirty(path, clientChanges);
                 },
                 Qt::QueuedConnection);
         }
@@ -1544,24 +1560,21 @@ void KDirWatchPrivate::slotRescan()
 
 #if HAVE_SYS_INOTIFY_H
         if (entry->isDir) {
-            // Report and clear the list of files that have changed in this directory.
-            // Remove duplicates by changing to set and back again:
-            // we don't really care about preserving the order of the
-            // original changes.
-            QStringList pendingFileChanges = entry->m_pendingFileChanges;
-            pendingFileChanges.removeDuplicates();
-            for (const QString &changedFilename : std::as_const(pendingFileChanges)) {
+            // Report and clear the files that have changed in this directory, each once.
+            const QHash<QString, KDirWatch::Changes> pendingFileChanges = std::exchange(entry->m_pendingFileChanges, {});
+            for (auto it = pendingFileChanges.cbegin(); it != pendingFileChanges.cend(); ++it) {
                 if (verboseDebug) {
-                    qCDebug(KDIRWATCH) << "processing pending file change for" << changedFilename;
+                    qCDebug(KDIRWATCH) << "processing pending file change for" << it.key() << it.value();
                 }
-                emitEvent(entry, Changed, changedFilename);
+                emitEvent(entry, Changed, it.key(), it.value());
             }
-            entry->m_pendingFileChanges.clear();
         }
 #endif
 
+        // Without inotify events, as with the stat backend, the kind of change is unknown.
+        const KDirWatch::Changes entryChanges = std::exchange(entry->m_pendingChanges, {});
         if (ev != NoChange) {
-            emitEvent(entry, ev);
+            emitEvent(entry, ev, QString(), entryChanges ? entryChanges : allChanges);
         }
     }
 
@@ -1870,7 +1883,13 @@ void KDirWatch::setCreated(const QString &_file)
 
 void KDirWatch::setDirty(const QString &_file)
 {
-    Q_EMIT dirty(_file);
+    emitDirty(_file, KDirWatchPrivate::allChanges);
+}
+
+void KDirWatch::emitDirty(const QString &path, Changes changes)
+{
+    Q_EMIT dirty(path);
+    Q_EMIT changed(path, changes);
 }
 
 void KDirWatch::setDeleted(const QString &_file)

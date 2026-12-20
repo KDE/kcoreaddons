@@ -38,6 +38,7 @@ SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accept
     <object-type name="KDirWatch">
         <enum-type name="Method" />
         <enum-type name="WatchMode" flags="WatchModes" />
+        <enum-type name="Change" flags="Changes" />
     </object-type>
     <namespace-type name="KFileSystemType">
         <enum-type name="Type" />
