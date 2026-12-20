@@ -26,6 +26,7 @@
 #define HAVE_QFILESYSTEMWATCHER 0
 #endif
 
+#include <QHash>
 #include <QList>
 #include <QMap>
 #include <QObject>
@@ -144,6 +145,8 @@ public:
         }
 
         bool dirty;
+        // What the events since the last scan changed in this entry itself, when the backend knows.
+        KDirWatch::Changes m_pendingChanges;
         void propagate_dirty();
 
         QList<const Client *> clientsForFileOrDir(const QString &tpath, bool *isDir) const;
@@ -163,7 +166,7 @@ public:
         // happen many times per second, though, so maintain a list of files in this directory
         // that can be emitted and flushed at the next slotRescan(...).
         // This will be unused if the Entry is not a directory.
-        QList<QString> m_pendingFileChanges;
+        QHash<QString, KDirWatch::Changes> m_pendingFileChanges;
 #endif
     };
 
@@ -188,7 +191,9 @@ public:
     void removeWatch(Entry *entry);
     Entry *entry(const QString &_path);
     int scanEntry(Entry *e);
-    void emitEvent(Entry *e, int event, const QString &fileName = QString());
+    void emitEvent(Entry *e, int event, const QString &fileName = QString(), KDirWatch::Changes changes = allChanges);
+
+    static constexpr KDirWatch::Changes allChanges = KDirWatch::Changes(KDirWatch::Change::Content | KDirWatch::Change::Attributes);
 
     static bool isNoisyFile(const char *filename);
 

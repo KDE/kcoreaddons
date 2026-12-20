@@ -68,6 +68,8 @@ private Q_SLOTS: // test methods
     void twoChangesInOneSecond();
     void touch1000Files();
     void watchAndModifyOneFile();
+    void changeKindOfAWatchedFile();
+    void changeKindOfAFileInAWatchedDir();
     void removeAndReAdd();
     void watchNonExistent();
     void watchNonExistentWithSingleton();
@@ -101,6 +103,7 @@ private:
     void removeFile(int num);
     void appendToFile(const QString &path);
     void appendToFile(int num);
+    KDirWatch::Changes waitForChanges(QSignalSpy &spy, const QString &path);
 
     QTemporaryDir m_tempDir;
     QString m_path;
@@ -343,6 +346,71 @@ void KDirWatch_UnitTest::watchAndModifyOneFile() // watch a specific file, and m
     }
     appendToFile(existingFile);
     QVERIFY(waitForOneSignal(watch, SIGNAL(dirty(QString)), existingFile));
+}
+
+KDirWatch::Changes KDirWatch_UnitTest::waitForChanges(QSignalSpy &spy, const QString &path)
+{
+    KDirWatch::Changes changes;
+    const auto collect = [&] {
+        for (const QVariantList &arguments : std::as_const(spy)) {
+            if (arguments.at(0).toString() == path) {
+                changes |= arguments.at(1).value<KDirWatch::Changes>();
+            }
+        }
+        spy.clear();
+        return changes != KDirWatch::Changes();
+    };
+    if (!QTest::qWaitFor(collect, 10000)) {
+        qWarning() << "No changed() signal for" << path;
+    }
+    return changes;
+}
+
+void KDirWatch_UnitTest::changeKindOfAWatchedFile()
+{
+    const QString file = m_path + QLatin1String("ChangeKindFile");
+    createFile(file);
+    KDirWatch watch;
+    watch.addFile(file);
+    watch.startScan();
+    QSignalSpy spy(&watch, &KDirWatch::changed);
+    const bool inotify = watch.internalMethod() == KDirWatch::INotify;
+    const KDirWatch::Changes both = KDirWatch::Change::Content | KDirWatch::Change::Attributes;
+
+    appendToFile(file);
+    QCOMPARE(waitForChanges(spy, file), inotify ? KDirWatch::Changes(KDirWatch::Change::Content) : both);
+
+#ifdef Q_OS_WIN
+    QSKIP("stat() has no change time on Windows, so a permission change is not seen");
+#endif
+    // The stat backend sees the change through the ctime, which has whole seconds here.
+    if (m_slow) {
+        waitUntilNewSecond();
+    }
+    QVERIFY(QFile::setPermissions(file, QFile::permissions(file) | QFileDevice::ExeOwner));
+    QCOMPARE(waitForChanges(spy, file), inotify ? KDirWatch::Changes(KDirWatch::Change::Attributes) : both);
+}
+
+void KDirWatch_UnitTest::changeKindOfAFileInAWatchedDir()
+{
+    KDirWatch watch;
+    if (watch.internalMethod() != KDirWatch::INotify) {
+        QSKIP("Only inotify reports the files that change in a watched directory");
+    }
+    const QString file = m_path + QLatin1String("ChangeKindInDir");
+    createFile(file);
+    watch.addDir(m_path);
+    watch.startScan();
+    QSignalSpy spy(&watch, &KDirWatch::changed);
+
+    // A setxattr() would also be an attribute change; chmod needs no xattr support.
+    QVERIFY(QFile::setPermissions(file, QFile::permissions(file) | QFileDevice::ExeOwner));
+    QCOMPARE(waitForChanges(spy, file), KDirWatch::Changes(KDirWatch::Change::Attributes));
+
+    appendToFile(file);
+    QCOMPARE(waitForChanges(spy, file), KDirWatch::Changes(KDirWatch::Change::Content));
+
+    QVERIFY(QFile::remove(file));
 }
 
 void KDirWatch_UnitTest::removeAndReAdd()
