@@ -6,6 +6,8 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 
+#pragma once
+
 #define EOUT "foo - stdout"
 #define EERR "bar - stderr"
 #define POUT "program output:\n"
