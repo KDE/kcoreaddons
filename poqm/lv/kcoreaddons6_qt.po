@@ -9,13 +9,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2025-05-26 17:56+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -73,26 +74,20 @@ msgid "Unknown"
 msgstr "Nezināma"
 
 #: lib/kaboutdata.cpp:283
-#, fuzzy, qt-format
-#| msgctxt "KAboutLicense|"
-#| msgid "This program is distributed under the terms of the %1."
+#, qt-format
 msgctxt "KAboutLicense|"
 msgid "<p>This program is distributed under the terms of the %1.</p>"
-msgstr "Šī programma tiek izplatīta saskaņā ar licenci: %1."
+msgstr "<p>Šī programma tiek izplatīta saskaņā ar licenci: %1.</p>"
 
 #: lib/kaboutdata.cpp:284
-#, fuzzy, qt-format
-#| msgctxt "KAboutLicense|"
-#| msgid ""
-#| "You can find the full term <a href=\"https://spdx.org/licenses/%1.html"
-#| "\">the SPDX website</a>"
+#, qt-format
 msgctxt "KAboutLicense|"
 msgid ""
 "<p>You can find the full terms on <a href=\"https://spdx.org/licenses/%1.html"
 "\">the SPDX website</a>.</p>"
 msgstr ""
-"Pilnus noteikumus varat atrast <a href=\"https://spdx.org/licenses/%1.html"
-"\"> SPDX tīmekļa vietnē</a>"
+"<p>Pilnus noteikumus varat atrast <a href=\"https://spdx.org/licenses/%1.html"
+"\">SPDX tīmekļa vietnē</a>.</p>"
 
 #: lib/kaboutdata.cpp:296
 msgctxt "KAboutLicense|"
@@ -279,8 +274,8 @@ msgid ""
 "internationalization visit <a href=\"https://l10n.kde.org\">https://l10n.kde."
 "org</a></p>"
 msgstr ""
-"<p>KDE ir pārtulkots daudzās valodās pateicoties tulkotāju komandu darbam no "
-"visas pasaules.</p><p>Papildu informācijai par KDE internacionalizāciju "
+"<p>KDE ir pārtulkots daudzās valodās, pateicoties tulkotāju komandu darbam "
+"visā pasaulē.</p><p>Papildu informācijai par KDE internacionalizāciju "
 "apmeklējiet <a href=\"https://l10n.kde.org\">https://l10n.kde.org</a></p>"
 
 #: lib/kaboutdata.cpp:1328
@@ -296,7 +291,7 @@ msgstr "Parādīt licences informāciju."
 #: lib/kaboutdata.cpp:1331
 msgctxt "KAboutData CLI|"
 msgid "The base file name of the desktop entry for this application."
-msgstr "Šīs programmas darbvirsmas ieraksta pamata datnes nosaukums"
+msgstr "Šīs programmas darbvirsmas ieraksta pamata datnes nosaukums."
 
 #: lib/kaboutdata.cpp:1332
 msgctxt "KAboutData CLI|"
@@ -317,19 +312,19 @@ msgstr "%1 uzrakstīja:"
 #: lib/kaboutdata.cpp:1361
 msgctxt "KAboutData CLI|"
 msgid "Please use https://bugs.kde.org to report bugs."
-msgstr "Lūdzam informēšanai par kļūdām izmantot „https://bugs.kde.org“."
+msgstr "Lūdzam par kļūdām ziņot, izmantojot https://bugs.kde.org."
 
 #: lib/kaboutdata.cpp:1363
 #, qt-format
 msgctxt "KAboutData CLI|"
 msgid "Please report bugs to %1."
-msgstr "Lūdzam par kļūdām ziņot „%1“."
+msgstr "Lūdzam par kļūdām ziņot: %1."
 
 #: lib/plugin/kpluginfactory.cpp:32
 #, qt-format
 msgctxt "KPluginFactory|"
 msgid "Could not find plugin %1"
-msgstr "Neizdevās atvērt spraudni „%1“"
+msgstr "Neizdevās atrast spraudni „%1“"
 
 #: lib/plugin/kpluginfactory.cpp:41
 #, qt-format
@@ -698,9 +693,9 @@ msgstr "%1 YiB"
 msgctxt "KFormat|"
 msgid "%n yr"
 msgid_plural "%n yr"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%n g."
+msgstr[1] "%n g."
+msgstr[2] "%n g."
 
 #. @item:intext abbreviated amount of days
 #: lib/util/kformatprivate.cpp:345
@@ -864,16 +859,13 @@ msgstr[2] "%n milisekunžu"
 
 #. @item:intext %n is a whole number
 #: lib/util/kformatprivate.cpp:515
-#, fuzzy, qt-format
-#| msgctxt "KFormat|"
-#| msgid "%n hour(s)"
-#| msgid_plural "%n hour(s)"
+#, qt-format
 msgctxt "KFormat|"
 msgid "%n year(s)"
 msgid_plural "%n year(s)"
-msgstr[0] "%n stunda"
-msgstr[1] "%n stundas"
-msgstr[2] "%n stundu"
+msgstr[0] "%n gads"
+msgstr[1] "%n gadi"
+msgstr[2] "%n gadu"
 
 #. @item:intext %n is a whole number
 #: lib/util/kformatprivate.cpp:520
@@ -937,7 +929,7 @@ msgstr "Nederīgs datums"
 #: lib/util/kformatprivate.cpp:598
 msgctxt "KFormat|"
 msgid "In two days"
-msgstr "Divu dienu laikā"
+msgstr "Pēc divām dienām"
 
 #: lib/util/kformatprivate.cpp:600
 msgctxt "KFormat|"
@@ -1005,9 +997,9 @@ msgstr[2] "%n min."
 msgctxt "KFormat|"
 msgid "In %n minute(s)"
 msgid_plural "In %n minute(s)"
-msgstr[0] "%n minūte"
-msgstr[1] "%n minūtes"
-msgstr[2] "%n minūšu"
+msgstr[0] "Pēc %n minūtes"
+msgstr[1] "Pēc %n minūtēm"
+msgstr[2] "Pēc %n minūtēm"
 
 #. relative datetime with %1 result of QLocale.toString(date, format) or formatRelativeDate and %2 result of QLocale.toString(time, timeformatType) If this does not fit the grammar of your language please contact the i18n team to solve the problem
 #: lib/util/kformatprivate.cpp:665
