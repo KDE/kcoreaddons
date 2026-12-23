@@ -156,6 +156,7 @@ target_sources(KF6CoreAddons PRIVATE
     util/ksignalhandler.cpp
     util/kmemoryinfo.cpp
     util/kruntimeplatform.cpp
+    util/ksandbox.cpp
     util/ksystemclockskewnotifier.cpp
     util/ksystemclockskewnotifierengine.cpp
     util/knarrow.cpp
@@ -186,6 +187,7 @@ target_sources(KF6CoreAddons PRIVATE
     util/kprocesslist.h
     util/kshell.h
     util/klibexec.h
+    util/ksandbox.h
     util/ksignalhandler.h
     util/kmemoryinfo.h
     util/kruntimeplatform.h
@@ -203,10 +205,7 @@ endif()
 if(NOT IOS)
     target_sources(KF6CoreAddons PRIVATE
         io/kprocess.cpp
-        util/ksandbox.cpp
-
         io/kprocess.h
-        util/ksandbox.h
     )
 endif()
 

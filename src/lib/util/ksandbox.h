@@ -51,6 +51,7 @@ struct ProcessContext {
     const QStringList arguments;
 };
 
+#if QT_CONFIG(process)
 /*!
  * Returns the actual program and arguments for running the QProcess on the host (e.g. a flatpak-spawn-wrapped argument list)
  * \since 5.97
@@ -62,6 +63,7 @@ KCOREADDONS_EXPORT KSandbox::ProcessContext makeHostContext(const QProcess &proc
  * \since 5.97
  */
 KCOREADDONS_EXPORT void startHostProcess(QProcess &process, QProcess::OpenMode mode = QProcess::ReadWrite);
+#endif
 
 } // namespace KSandbox
 

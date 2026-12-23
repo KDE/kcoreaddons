@@ -26,7 +26,8 @@ bool KSandbox::isSnap()
     return isSnap;
 }
 
-bool checkHasFlatpakSpawnPrivileges()
+#if QT_CONFIG(process)
+static bool checkHasFlatpakSpawnPrivileges()
 {
     QFile f(QStringLiteral("/.flatpak-info"));
     if (!f.open(QIODevice::ReadOnly)) {
@@ -72,3 +73,4 @@ KCOREADDONS_EXPORT void KSandbox::startHostProcess(QProcess &process, QProcess::
     const auto context = makeHostContext(process);
     process.start(context.program, context.arguments, mode);
 }
+#endif
