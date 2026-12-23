@@ -275,7 +275,7 @@ private:
         //         1 means "in progress of initing"
         //         2 means "ready"
         uint usecSleepTime = 8; // Start by sleeping for 8 microseconds
-        while (m_mapped->ready.loadRelaxed() != 2) {
+        while (m_mapped->ready.loadAcquire() != 2) {
             if (Q_UNLIKELY(usecSleepTime >= (1 << 21))) {
                 // Didn't acquire within ~8 seconds?  Assume an issue exists
                 detachFromSharedMemory(false);
