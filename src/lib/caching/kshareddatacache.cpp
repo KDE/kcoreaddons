@@ -476,7 +476,7 @@ unsigned KSharedDataCache::freeSize() const
 KSharedDataCache::EvictionPolicy KSharedDataCache::evictionPolicy() const
 {
     if (d && d->shm) {
-        return static_cast<EvictionPolicy>(d->shm->evictionPolicy.fetchAndAddAcquire(0));
+        return static_cast<EvictionPolicy>(d->shm->evictionPolicy.loadAcquire());
     }
 
     return NoEvictionPreference;
@@ -485,14 +485,14 @@ KSharedDataCache::EvictionPolicy KSharedDataCache::evictionPolicy() const
 void KSharedDataCache::setEvictionPolicy(EvictionPolicy newPolicy)
 {
     if (d && d->shm) {
-        d->shm->evictionPolicy.fetchAndStoreRelease(static_cast<int>(newPolicy));
+        d->shm->evictionPolicy.storeRelease(static_cast<int>(newPolicy));
     }
 }
 
 unsigned KSharedDataCache::timestamp() const
 {
     if (d && d->shm) {
-        return static_cast<unsigned>(d->shm->cacheTimestamp.fetchAndAddAcquire(0));
+        return static_cast<unsigned>(d->shm->cacheTimestamp.loadAcquire());
     }
 
     return 0;
@@ -501,6 +501,6 @@ unsigned KSharedDataCache::timestamp() const
 void KSharedDataCache::setTimestamp(unsigned newTimestamp)
 {
     if (d && d->shm) {
-        d->shm->cacheTimestamp.fetchAndStoreRelease(static_cast<int>(newTimestamp));
+        d->shm->cacheTimestamp.storeRelease(static_cast<int>(newTimestamp));
     }
 }
