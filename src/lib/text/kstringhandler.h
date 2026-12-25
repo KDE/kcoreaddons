@@ -249,5 +249,24 @@ KCOREADDONS_EXPORT QString preProcessWrap(const QString &text);
 */
 KCOREADDONS_EXPORT int logicalLength(const QString &text);
 
+/*!
+  Folds differences which are usually irrelevant when searching or matching text.
+
+  Case, diacritics and Latin ligatures are folded, so that "Café" and "cafe" or
+  "ﬁle" and "file" give the same result. Letters which are not composed with a
+  diacritic in Unicode, such as "ø", "ł" or "ß", are kept.
+
+  The result is only meant to be compared with other folded strings, not to be
+  displayed. Its length can differ from the length of \a text.
+
+  \a text the text to fold
+
+  \a caseSensitivity use Qt::CaseSensitive to preserve the case
+
+  Returns the folded text
+
+  \since 6.34
+*/
+[[nodiscard]] KCOREADDONS_EXPORT QString foldForSearch(QStringView text, Qt::CaseSensitivity caseSensitivity = Qt::CaseInsensitive);
 }
 #endif

@@ -8,6 +8,8 @@ QTEST_MAIN(KStringHandlerTest)
 
 #include "kstringhandler.h"
 
+using namespace Qt::StringLiterals;
+
 QString KStringHandlerTest::test = QStringLiteral("The quick brown fox jumped over the lazy bridge. ");
 
 void KStringHandlerTest::capwords()
@@ -258,6 +260,41 @@ void KStringHandlerTest::rsqueeze()
     QFETCH(QString, expected);
 
     QCOMPARE(KStringHandler::rsqueeze(string, length), expected);
+}
+
+void KStringHandlerTest::foldForSearch_data()
+{
+    QTest::addColumn<QString>("string");
+    QTest::addColumn<QString>("caseInsensitive");
+    QTest::addColumn<QString>("caseSensitive");
+
+    QTest::newRow("empty") << QString() << QString() << QString();
+    QTest::newRow("ascii") << u"Hello World 42"_s << u"hello world 42"_s << u"Hello World 42"_s;
+    QTest::newRow("precomposed") << u"Caf\u00C9"_s << u"cafe"_s << u"CafE"_s;
+    QTest::newRow("combining") << u"CafE\u0301"_s << u"cafe"_s << u"CafE"_s;
+    QTest::newRow("multiple-diacritics") << u"Vi\u1EC7t"_s << u"viet"_s << u"Viet"_s;
+    QTest::newRow("dotted-i") << u"\u0130zmir"_s << u"izmir"_s << u"Izmir"_s;
+    QTest::newRow("ligature") << u"\uFB01le"_s << u"file"_s << u"file"_s;
+    QTest::newRow("ligature-with-diacritic") << u"\u01C6"_s << u"dz"_s << u"dz"_s;
+    QTest::newRow("sharp-s") << u"Stra\u00DFe"_s << u"stra\u00DFe"_s << u"Stra\u00DFe"_s;
+    QTest::newRow("not-decomposable") << u"\u0141\u00F8"_s << u"\u0142\u00F8"_s << u"\u0141\u00F8"_s;
+    QTest::newRow("greek") << u"\u0386\u03B8"_s << u"\u03B1\u03B8"_s << u"\u0391\u03B8"_s;
+    QTest::newRow("hangul") << u"\uD55C\uAE00"_s << u"\uD55C\uAE00"_s << u"\uD55C\uAE00"_s;
+    QTest::newRow("devanagari") << u"\u0939\u093F\u0928\u094D\u0926\u0941"_s << u"\u0939\u093F\u0928\u094D\u0926\u0941"_s
+                                << u"\u0939\u093F\u0928\u094D\u0926\u0941"_s;
+    QTest::newRow("non-bmp") << u"\U0001F600 \U00010400"_s << u"\U0001F600 \U00010428"_s << u"\U0001F600 \U00010400"_s;
+}
+
+void KStringHandlerTest::foldForSearch()
+{
+    QFETCH(QString, string);
+    QFETCH(QString, caseInsensitive);
+    QFETCH(QString, caseSensitive);
+
+    QCOMPARE(KStringHandler::foldForSearch(string), caseInsensitive);
+    QCOMPARE(KStringHandler::foldForSearch(string, Qt::CaseSensitive), caseSensitive);
+    // Folding is idempotent
+    QCOMPARE(KStringHandler::foldForSearch(caseInsensitive), caseInsensitive);
 }
 
 #include "moc_kstringhandlertest.cpp"

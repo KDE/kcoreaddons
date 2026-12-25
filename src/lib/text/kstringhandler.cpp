@@ -251,3 +251,28 @@ int KStringHandler::logicalLength(const QString &text)
     }
     return length;
 }
+
+QString KStringHandler::foldForSearch(QStringView text, Qt::CaseSensitivity caseSensitivity)
+{
+    QString result;
+    result.reserve(text.size());
+    for (const QChar c : text) {
+        // Ligatures only have a compatibility decomposition
+        if (c.decompositionTag() == QChar::Compat && c.isLetter() && c.script() == QChar::Script_Latin) {
+            result += c.decomposition();
+        } else {
+            result += c;
+        }
+    }
+
+    result = result.normalized(QString::NormalizationForm_D);
+    // Marks belonging to a script, e.g. the Devanagari vowel signs, are not diacritics
+    result.removeIf([](QChar c) {
+        return c.category() == QChar::Mark_NonSpacing && c.script() == QChar::Script_Inherited;
+    });
+
+    if (caseSensitivity == Qt::CaseInsensitive) {
+        result = std::move(result).toCaseFolded();
+    }
+    return result.normalized(QString::NormalizationForm_C);
+}

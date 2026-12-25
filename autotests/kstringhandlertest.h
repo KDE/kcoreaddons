@@ -23,6 +23,8 @@ private Q_SLOTS:
     void csqueeze_data();
     void rsqueeze();
     void rsqueeze_data();
+    void foldForSearch();
+    void foldForSearch_data();
 
 private:
     static QString test;
