@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -24,8 +24,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 "X-Launchpad-Export-Date: 2007-11-22 17:44+0000\n"
-"X-Generator: Lokalize 25.04.1\n"
 "X-Qt-Contexts: true\n"
 
 #: lib/io/kfilesystemtype.cpp:306
@@ -291,7 +291,7 @@ msgstr "Parādīt licences informāciju."
 #: lib/kaboutdata.cpp:1331
 msgctxt "KAboutData CLI|"
 msgid "The base file name of the desktop entry for this application."
-msgstr "Šīs programmas darbvirsmas ieraksta pamata datnes nosaukums."
+msgstr "Šīs lietotnes darbvirsmas ieraksta pamata datnes nosaukums."
 
 #: lib/kaboutdata.cpp:1332
 msgctxt "KAboutData CLI|"
@@ -301,7 +301,7 @@ msgstr "datnes nosaukums"
 #: lib/kaboutdata.cpp:1342
 msgctxt "KAboutData CLI|"
 msgid "This application was written by somebody who wants to remain anonymous."
-msgstr "Šo programmu uzrakstīja persona, kura vēlējās palikt anonīma."
+msgstr "Šo lietotni uzrakstīja persona, kura vēlējās palikt anonīma."
 
 #: lib/kaboutdata.cpp:1350
 #, qt-format
@@ -1059,96 +1059,71 @@ msgstr "„KListOpenFilesJob“ nav atbalstīts „Windows“ operētājsistēm�
 #~ msgstr "%1 %2 %3"
 
 #, fuzzy
-#~| msgid "The library %1 does not offer a KDE 4 compatible factory."
 #~ msgctxt "KPluginLoader|"
 #~ msgid "The library %1 does not offer a KPluginFactory."
 #~ msgstr "Bibliotēka %1 nepiedāvā ar KDE savietojamu ražotāju."
 
 #, fuzzy
-#~| msgctxt "City, Country"
-#~| msgid "%1, %2"
 #~ msgctxt "KFormat|"
 #~ msgid "%1, %2"
 #~ msgstr "%1, %2"
 
 #, fuzzy
-#~| msgctxt "@option last month"
-#~| msgid "Last Month"
 #~ msgctxt "KFormat|most recent such day before today"
 #~ msgid "Last Monday"
 #~ msgstr "Pagājušajā mēnesī"
 
 #, fuzzy
-#~| msgctxt "@option last year"
-#~| msgid "Last Year"
 #~ msgctxt "KFormat|most recent such day before today"
 #~ msgid "Last Tuesday"
 #~ msgstr "Pagājušajā gadā"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "referring to a filter on the modification and usage date of files/"
-#~| "resources"
-#~| msgid "Last Week"
 #~ msgctxt "KFormat|most recent such day before today"
 #~ msgid "Last Wednesday"
 #~ msgstr "Pagājušajā nedēļā"
 
 #, fuzzy
-#~| msgctxt "@option last year"
-#~| msgid "Last Year"
 #~ msgctxt "KFormat|most recent such day before today"
 #~ msgid "Last Saturday"
 #~ msgstr "Pagājušajā gadā"
 
 #, fuzzy
-#~| msgctxt "@option next month"
-#~| msgid "Next Month"
 #~ msgctxt "KFormat|the next such day after today"
 #~ msgid "Next Monday"
 #~ msgstr "Nākamais mēnesis"
 
 #, fuzzy
-#~| msgid "Next year"
 #~ msgctxt "KFormat|the next such day after today"
 #~ msgid "Next Tuesday"
 #~ msgstr "Nākamais gads"
 
 #, fuzzy
-#~| msgctxt "@option next week"
-#~| msgid "Next Week"
 #~ msgctxt "KFormat|the next such day after today"
 #~ msgid "Next Wednesday"
 #~ msgstr "Nākamā nedēļa"
 
 #, fuzzy
-#~| msgid "Next year"
 #~ msgctxt "KFormat|the next such day after today"
 #~ msgid "Next Friday"
 #~ msgstr "Nākamais gads"
 
 #, fuzzy
-#~| msgid "Next year"
 #~ msgctxt "KFormat|the next such day after today"
 #~ msgid "Next Saturday"
 #~ msgstr "Nākamais gads"
 
 #, fuzzy
-#~| msgid "Next year"
 #~ msgctxt "KFormat|the next such day after today"
 #~ msgid "Next Sunday"
 #~ msgstr "Nākamais gads"
 
 #, fuzzy
-#~| msgctxt "@option last week"
-#~| msgid "Last Week"
 #~ msgctxt "KFormat|"
 #~ msgid "Last %1"
 #~ msgstr "Pagājušajā nedēļā"
 
 #, fuzzy
-#~| msgctxt "Opposite to Back"
-#~| msgid "Next"
 #~ msgctxt "KFormat|"
 #~ msgid "Next %1"
 #~ msgstr "Nākamais"
