@@ -105,6 +105,12 @@ if (UNIX AND NOT IOS)
     endif ()
 endif ()
 
+if (IOS)
+    target_sources(KF6CoreAddons PRIVATE
+        util/kuser_stub.cpp
+    )
+endif()
+
 if(HAVE_QTDBUS)
     set(_dbus_SRCS)
 

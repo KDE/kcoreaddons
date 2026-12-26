@@ -264,7 +264,7 @@ public:
      */
     explicit KUser(const char *name);
 
-#ifndef Q_OS_WIN
+#if !defined(Q_OS_WIN) && !defined(Q_OS_IOS)
     /*!
      * Creates an object from a passwd structure.
      * If the pointer is null isValid() will return false.
@@ -468,7 +468,7 @@ public:
      */
     explicit KUserGroup(K_GID gid);
 
-#ifndef Q_OS_WIN
+#if !defined(Q_OS_WIN) && !defined(Q_OS_IOS)
     /*!
      * Creates an object from a group structure.
      * If the pointer is null, isValid() will return false.
