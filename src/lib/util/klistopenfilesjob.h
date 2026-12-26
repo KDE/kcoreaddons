@@ -12,11 +12,11 @@
 #ifndef KLISTOPENFILESJOB_H
 #define KLISTOPENFILESJOB_H
 
+#include "kprocesslist.h"
 #include <QObject>
 #include <QString>
 #include <kcoreaddons_export.h>
 #include <kjob.h>
-#include <kprocesslist.h>
 
 #include <memory>
 

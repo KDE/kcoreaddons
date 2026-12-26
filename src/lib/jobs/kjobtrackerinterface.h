@@ -9,8 +9,8 @@
 #ifndef KJOBTRACKERINTERFACE_H
 #define KJOBTRACKERINTERFACE_H
 
+#include "kjob.h"
 #include <kcoreaddons_export.h>
-#include <kjob.h>
 
 #include <QObject>
 #if KCOREADDONS_ENABLE_DEPRECATED_SINCE(6, 33)

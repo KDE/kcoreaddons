@@ -9,7 +9,7 @@
 #include "kshell.h"
 #include "kshell_p.h"
 
-#include <kuser.h>
+#include "kuser.h"
 
 #include <QChar>
 #include <QStringList>

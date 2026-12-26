@@ -9,8 +9,8 @@
 #ifndef KCOMPOSITEJOB_H
 #define KCOMPOSITEJOB_H
 
+#include "kjob.h"
 #include <kcoreaddons_export.h>
-#include <kjob.h>
 
 #include <QList>
 
