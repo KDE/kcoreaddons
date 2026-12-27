@@ -92,7 +92,7 @@ if (UNIX)
     add_unit_test(kfiledescriptortest)
 endif ()
 
-if(NOT IOS)
+if(QT_FEATURE_process)
     add_unit_test(kprocesstest)
 endif()
 
@@ -115,7 +115,7 @@ ecm_add_test(ktexttohtmltest.cpp
 add_executable(ktexttohtmlbenchmarktest ktexttohtmlbenchmarktest.cpp ${CMAKE_SOURCE_DIR}/src/lib/text/ktexttohtml.cpp ${CMAKE_SOURCE_DIR}/src/lib/text/kemoticonsparser.cpp)
 target_link_libraries(ktexttohtmlbenchmarktest PUBLIC ktexttohtmlteststatic)
 
-if(NOT IOS)
+if(QT_FEATURE_process)
     add_executable(kprocesstest_helper kprocesstest_helper.cpp)
     target_link_libraries(kprocesstest_helper KF6::CoreAddons)
 endif()

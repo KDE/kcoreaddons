@@ -202,7 +202,7 @@ elseif(HAVE_QTDBUS)
     target_sources(KF6CoreAddons PRIVATE util/ksystemclockskewnotifierengine_dbus.cpp)
 endif()
 
-if(NOT IOS)
+if(QT_FEATURE_process)
     target_sources(KF6CoreAddons PRIVATE
         io/kprocess.cpp
         io/kprocess.h
