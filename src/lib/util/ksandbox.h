@@ -4,7 +4,10 @@
 #ifndef KSANDBOX_H
 #define KSANDBOX_H
 
+#include <qtconfigmacros.h>
+#if QT_CONFIG(process)
 #include <QProcess>
+#endif
 
 #include <kcoreaddons_export.h>
 
