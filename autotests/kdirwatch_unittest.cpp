@@ -13,6 +13,7 @@
 #include <QDebug>
 #include <QDir>
 #include <QFileInfo>
+#include <QScopeGuard>
 #include <QSignalSpy>
 
 #include <QTemporaryDir>
@@ -78,6 +79,7 @@ private Q_SLOTS: // test methods
     void testDeleteAndRecreateFile();
     void testDeleteAndRecreateDir();
     void testMoveTo();
+    void testFileInRootFolder();
     void nestedEventLoop();
     void testHardlinkChange();
     void stopAndRestart();
@@ -690,6 +692,30 @@ void KDirWatch_UnitTest::testMoveTo()
     waitUntilMTimeChange(m_path);
     createFile(filetemp);
     QVERIFY(waitForOneSignal(watch, SIGNAL(dirty(QString)), m_path));
+}
+
+void KDirWatch_UnitTest::testFileInRootFolder()
+{
+    KDirWatch watch;
+    if (watch.internalMethod() != KDirWatch::INotify) {
+        QSKIP("Only inotify reports the files created in a watched folder");
+    }
+    const QString filePath = QStringLiteral("/kdirwatch_unittest-%1").arg(QCoreApplication::applicationPid());
+    QFile file(filePath);
+    if (!file.open(QIODevice::WriteOnly)) {
+        QSKIP("The root folder is not writable");
+    }
+    file.close();
+    QVERIFY(QFile::remove(filePath));
+    auto cleanup = qScopeGuard([&filePath] {
+        QFile::remove(filePath);
+    });
+
+    watch.addDir(QStringLiteral("/"), KDirWatch::WatchFiles);
+    createFile(filePath);
+    QVERIFY(waitForOneSignal(watch, SIGNAL(created(QString)), filePath));
+    QFile::remove(filePath);
+    QVERIFY(waitForOneSignal(watch, SIGNAL(deleted(QString)), filePath));
 }
 
 void KDirWatch_UnitTest::nestedEventLoop() // #220153: watch two files, and modify 2nd while in slot for 1st

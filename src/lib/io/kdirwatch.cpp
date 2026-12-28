@@ -109,6 +109,13 @@ std::chrono::nanoseconds statChangeTime(const QT_STATBUF &statBuf)
 {
     return qMax(statCTime(statBuf), statMTime(statBuf));
 }
+
+// Joins a folder path and a name with a single slash, also when the folder is the root folder "/".
+QString concatPaths(QStringView folder, QStringView name)
+{
+    const QStringView separator = folder.endsWith(u'/') ? QStringView() : QStringView(u"/");
+    return folder + separator + name;
+}
 }
 
 Q_DECLARE_LOGGING_CATEGORY(KDIRWATCH)
@@ -357,7 +364,7 @@ void KDirWatchPrivate::inotifyEventReceived()
             e->m_pendingChanges |= changes;
         }
 
-        const QString tpath = e->path + QLatin1Char('/') + path;
+        const QString tpath = concatPaths(e->path, path);
 
         qCDebug(KDIRWATCH).nospace() << "got event " << inotifyEventName(event) << " for entry " << e->path
                                         << (event->mask & IN_ISDIR ? " [directory] " : " [file] ") << path;
@@ -1389,7 +1396,7 @@ void KDirWatchPrivate::emitEvent(Entry *e, int event, const QString &fileName, K
             path = fileName;
         } else {
 #ifdef Q_OS_UNIX
-            path += QLatin1Char('/') + fileName;
+            path = concatPaths(e->path, fileName);
 #elif defined(Q_OS_WIN)
             // current drive is passed instead of /
             path += QStringView(QDir::currentPath()).left(2) + QLatin1Char('/') + fileName;
