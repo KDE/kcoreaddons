@@ -87,7 +87,7 @@ msgid ""
 "licensing terms.\n"
 msgstr ""
 "Uşbu dastur uçun litsenziyalaş şartlari körsatilmagan.\n"
-"Litsenziyalaş şartlari haqida malumot oliş uçun hujjatlarni\n"
+"Litsenziyalaş şartlari haqida maʼlumot oliş uçun hujjatlarni\n"
 "yoki manba kodini tekşiring.\n"
 
 #: lib/kaboutdata.cpp:304
@@ -194,7 +194,7 @@ msgstr "ODbL v1.0"
 #: lib/kaboutdata.cpp:385
 msgctxt "KAboutLicense|@item license"
 msgid "Open Data Commons Open Database License v1.0"
-msgstr "Open Data Commons Oçiq Malumotlar Bazasi Litsenziyasi v1.0"
+msgstr "Open Data Commons Oçiq Maʼlumotlar Bazasi Litsenziyasi v1.0"
 
 #: lib/kaboutdata.cpp:388
 msgctxt "KAboutLicense|@item license (short name)"
@@ -224,7 +224,7 @@ msgstr "Boost Litsenziyasi"
 #: lib/kaboutdata.cpp:397
 msgctxt "KAboutLicense|@item license"
 msgid "Boost Software License 1.0"
-msgstr "Boost Dasturiy Taminot Litsenziyasi 1.0"
+msgstr "Boost Dasturiy Taʼminot Litsenziyasi 1.0"
 
 #: lib/kaboutdata.cpp:400
 msgctxt "KAboutLicense|@item license (short name)"
@@ -265,19 +265,19 @@ msgid ""
 "org</a></p>"
 msgstr ""
 "<p>Butun dunyo böylab tarjima jamoalarining mehnati tufayli KDE köplab "
-"tillarga tarjima qilingan.</p><p>KDE xalqarolaştiruv haqida köproq malumot "
+"tillarga tarjima qilingan.</p><p>KDE xalqarolaştiruv haqida köproq maʼlumot "
 "oliş uçun <a href=\"https://l10n.kde.org\">https://l10n.kde.org</a> saytiga "
 "taşrif buyuring</p>"
 
 #: lib/kaboutdata.cpp:1328
 msgctxt "KAboutData CLI|"
 msgid "Show author information."
-msgstr "Muallif haqidagi malumotni körsatiş."
+msgstr "Muallif haqidagi maʼlumotni körsatiş."
 
 #: lib/kaboutdata.cpp:1329
 msgctxt "KAboutData CLI|"
 msgid "Show license information."
-msgstr "Litsenziya haqidagi malumotni körsatiş."
+msgstr "Litsenziya haqidagi maʼlumotni körsatiş."
 
 #: lib/kaboutdata.cpp:1331
 msgctxt "KAboutData CLI|"
