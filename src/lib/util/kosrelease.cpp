@@ -15,6 +15,7 @@
 // Sets a QString var
 static void setVar(QString *var, const QString &value)
 {
+#ifndef Q_OS_IOS
     // Values may contain quotation marks, strip them as we have no use for them.
     KShell::Errors error;
     QStringList args = KShell::splitArgs(value, KShell::NoOptions, &error);
@@ -22,11 +23,13 @@ static void setVar(QString *var, const QString &value)
         return;
     }
     *var = args.join(QLatin1Char(' '));
+#endif
 }
 
 // Sets a QStringList var (i.e. splits a string value)
 static void setVar(QStringList *var, const QString &value)
 {
+#ifndef Q_OS_IOS
     // Instead of passing the verbatim value we manually strip any initial quotes
     // and then run it through KShell. At this point KShell will actually split
     // by spaces giving us the final QStringList.
@@ -47,6 +50,7 @@ static void setVar(QStringList *var, const QString &value)
         return;
     }
     *var = args;
+#endif
 }
 
 static QStringList splitEntry(const QString &line)
