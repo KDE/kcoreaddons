@@ -18,3 +18,4 @@ Options:
   - autotests
  enable-lsan: True
  run-installed-library-check-on: ['@all']
+ enable-ubsan: true
